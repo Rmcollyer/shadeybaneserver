@@ -1,0 +1,19 @@
+Skipping git pull to preserve local changes...
+Buildfile: /home/mbbox/magicbane/build/build.xml
+
+clean:
+   [delete] Deleting directory /home/mbbox/magicbane/build/bin
+    [mkdir] Created dir: /home/mbbox/magicbane/build/bin
+   [delete] Deleting directory /home/mbbox/magicbane/build/classes
+    [mkdir] Created dir: /home/mbbox/magicbane/build/classes
+
+compile:
+    [javac] Compiling 824 source files to /home/mbbox/magicbane/build/classes
+    [javac] Note: Some input files use unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+
+createjar:
+      [jar] Building jar: /home/mbbox/magicbane/build/bin/magicbane.jar
+
+BUILD SUCCESSFUL
+Total time: 7 seconds

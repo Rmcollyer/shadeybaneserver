@@ -1,0 +1,110 @@
+INFO 2026-02-16 11:15:37.908 [main] engine.gameManager.ConfigManager.init(120) : Loading config from environment.
+INFO 2026-02-16 11:15:37.909 [main] engine.gameManager.ConfigManager.init(124) : MB_BIND_ADDR:172.17.0.2
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_EXTERNAL_ADDR:0.0.0.0
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_ADDRESS:localhost
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_PORT:3306
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_NAME:magicbane
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_USER:magicbox
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_PASS:ArtyomWasHere
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_ADDR:0.0.0.0
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_USER:forumuser
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_PASS:forumpass
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_PORT:6000
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_AUTOREG:TRUE
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_FNAME_REGEX:^[A-Za-z]+$
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_MAJOR_VER:1.2.26.0
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_MINOR_VER:5.26.0
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_NAME:Shadeybane
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_MAPID:162
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_REALMMAP:3000002
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_PORT:8000
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_ACCESS_LVL:ACTIVE
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_WAREHOUSE_PUSH:false
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_MAINTENANCE:false
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_GREETING:Welcome to Shadeybane
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_KEYCLONE_MAX:4
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_USE_RUINS:false
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_AI_CAST_FREQUENCY:1.0
+INFO 2026-02-16 11:15:37.910 [main] engine.gameManager.ConfigManager.init(124) : MB_AI_AGGRO_RANGE:1.0
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_EXP_RATE:10
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_DROP_RATE:10
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_GOLD_RATE:10
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_EXP_RATE:20
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_DROP_RATE:20
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_GOLD_RATE:20
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_DURATION:2
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_MIN_LEVEL:10
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_PRODUCTION_RATE:5
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_SERVERID:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_BOTTOKEN:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ROLEID:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ANNOUNCE:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_SEPTIC:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_CHANGELOG:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_POLITICAL:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_GENERAL:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_FORTOFIX:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_RECRUIT:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_MAGICBOX:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ADMINLOG:8675309
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(132) : Determine current Repo branch
+INFO 2026-02-16 11:15:37.911 [main] engine.gameManager.ConfigManager.init(161) : Compiling regex
+INFO 2026-02-16 11:15:37.912 [main] engine.server.login.LoginServer.init(235) : Initializing Database layer
+INFO 2026-02-16 11:15:37.912 [main] engine.server.login.LoginServer.initDatabaseLayer(296) : Configuring Magicbane to use Database: 'magicbane' on localhost:3306
+INFO 2026-02-16 11:15:39.688 [main] engine.gameManager.DbManager.configureConnectionPool(326) : Database configured with 16 connections
+INFO 2026-02-16 11:15:39.690 [main] engine.server.login.LoginServer.init(238) : Initializing Network
+INFO 2026-02-16 11:15:39.780 [main] engine.server.login.LoginServer.init(241) : Initializing Client Connection Manager
+INFO 2026-02-16 11:15:39.780 [main] engine.server.login.LoginServer.initClientConnectionManager(343) : AUTOCONFIG EXTERNAL IP ADDRESS
+INFO 2026-02-16 11:15:40.078 [main] engine.server.login.LoginServer.initClientConnectionManager(360) : External address: 45.63.65.82:6000
+INFO 2026-02-16 11:15:40.078 [main] engine.server.login.LoginServer.initClientConnectionManager(361) : Internal address: 172.17.0.2:6000
+INFO 2026-02-16 11:15:40.080 [main] engine.net.AbstractConnectionManager.<init>(54) : Shadeybane.ClientConnMan Configured to listen: /172.17.0.2:6000
+INFO 2026-02-16 11:15:40.081 [main] engine.server.login.LoginServer.init(245) : Initializing SessionManager.
+INFO 2026-02-16 11:15:40.082 [main] engine.server.login.LoginServer.init(251) : Initializing PowersManager.
+INFO 2026-02-16 11:15:40.803 [Shadeybane.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_0 with 4 workers
+INFO 2026-02-16 11:15:40.803 [Shadeybane.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_1 with 2 workers
+INFO 2026-02-16 11:15:40.804 [Shadeybane.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_2 with 1 workers
+INFO 2026-02-16 11:15:40.804 [Shadeybane.ClientConnMan] engine.job.JobManager._startup(159) : JM Starting up... 
+INFO 2026-02-16 11:15:46.102 [JobWorker_0_1] engine.server.login.LoginServerMsgHandler.KickToLogin(304) : Kicking to Login. Message: ''
+INFO 2026-02-16 11:15:48.305 [JobWorker_0_3] engine.server.login.LoginServerMsgHandler.KickToLogin(304) : Kicking to Login. Message: ''
+INFO 2026-02-16 11:15:48.389 [main] engine.db.handlers.dbRuneBaseHandler.LOAD_ALLOWED_STARTING_RUNES_FOR_BASECLASS(138) : read: 97 cached: 5
+INFO 2026-02-16 11:15:48.390 [main] engine.db.handlers.dbRuneBaseHandler.LOAD_ALLOWED_STARTING_RUNES_FOR_RACE(176) : read: 324 cached: 23
+INFO 2026-02-16 11:15:48.896 [main] engine.db.handlers.dbRaceHandler.LOAD_ALL_RACES(160) : read: 26 cached: 26
+INFO 2026-02-16 11:15:48.899 [main] engine.server.login.LoginServer.init(260) : Initializing Blueprint data.
+INFO 2026-02-16 11:15:48.978 [main] engine.db.handlers.dbBlueprintHandler.LOAD_ALL_BLUEPRINTS(82) : read: 168 cached: 168
+INFO 2026-02-16 11:15:48.978 [main] engine.server.login.LoginServer.init(263) : Loading Kits
+INFO 2026-02-16 11:15:48.987 [main] engine.server.login.LoginServer.init(266) : Initializing ItemBase data.
+INFO 2026-02-16 11:15:57.405 [JobWorker_0_0] engine.server.login.LoginServerMsgHandler.KickToLogin(304) : Kicking to Login. Message: ''
+INFO 2026-02-16 11:16:03.605 [JobWorker_0_1] engine.server.login.LoginServerMsgHandler.KickToLogin(304) : Kicking to Login. Message: ''
+WARNING 2026-02-16 11:16:16.411 [JobWorker_0_0] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 809eb37263e100a91663d5e56b06f007
+INFO 2026-02-16 11:16:17.608 [main] engine.db.handlers.dbItemBaseHandler.LOAD_ALL_ITEMBASES(96) : read: 5094 cached: 5094
+INFO 2026-02-16 11:16:17.608 [main] engine.server.login.LoginServer.init(269) : Initializing Race data
+INFO 2026-02-16 11:16:17.806 [main] engine.db.handlers.dbRaceHandler.LOAD_ALL_RACES(160) : read: 26 cached: 26
+INFO 2026-02-16 11:16:17.807 [main] engine.server.login.LoginServer.init(273) : Initializing Errant Guild
+INFO 2026-02-16 11:16:17.810 [main] engine.server.login.LoginServer.init(276) : Loading All Guilds
+INFO 2026-02-16 11:16:18.083 [main] engine.server.login.LoginServer.init(280) : ***Boot Successful***
+WARNING 2026-02-16 11:16:18.603 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: d33ebd81a844519ecd46c356377f1571
+INFO 2026-02-16 11:16:18.914 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+WARNING 2026-02-16 11:16:27.703 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 4f453a5bdbcb7c8cc4604250838f4d5d
+INFO 2026-02-16 11:16:33.023 [JobWorker_0_1] engine.server.login.LoginServerMsgHandler.Login(287) : Shadeyoaks(42218) has successfully logged in from /200.50.136.133:55284
+WARNING 2026-02-16 11:16:33.904 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 23a57824313f3282c2a34013df2c2780
+INFO 2026-02-16 11:30:55.903 [main] engine.server.login.LoginServer.invalidateCacheList(449) : INVALIDATED : character UUID: 42220
+INFO 2026-02-16 11:30:57.610 [main] engine.server.login.LoginServer.invalidateCacheList(461) : Player active state is : false
+INFO 2026-02-16 11:31:27.707 [main] engine.server.login.LoginServer.invalidateCacheList(449) : INVALIDATED : character UUID: 42220
+INFO 2026-02-16 11:31:27.805 [main] engine.server.login.LoginServer.invalidateCacheList(461) : Player active state is : false
+INFO 2026-02-16 11:31:58.107 [main] engine.server.login.LoginServer.invalidateCacheList(449) : INVALIDATED : character UUID: 42220
+INFO 2026-02-16 11:31:58.115 [main] engine.server.login.LoginServer.invalidateCacheList(461) : Player active state is : false
+INFO 2026-02-16 11:32:28.318 [main] engine.server.login.LoginServer.invalidateCacheList(449) : INVALIDATED : character UUID: 42220
+INFO 2026-02-16 11:32:28.322 [main] engine.server.login.LoginServer.invalidateCacheList(461) : Player active state is : false
+INFO 2026-02-16 11:43:34.612 [main] engine.server.login.LoginServer.invalidateCacheList(449) : INVALIDATED : character UUID: 42220
+INFO 2026-02-16 11:43:34.619 [main] engine.server.login.LoginServer.invalidateCacheList(461) : Player active state is : false
+INFO 2026-02-16 11:44:36.104 [main] engine.server.login.LoginServer.invalidateCacheList(449) : INVALIDATED : character UUID: 42220
+INFO 2026-02-16 11:44:36.112 [main] engine.server.login.LoginServer.invalidateCacheList(461) : Player active state is : false
+INFO 2026-02-16 11:46:08.607 [main] engine.server.login.LoginServer.invalidateCacheList(449) : INVALIDATED : character UUID: 42220
+INFO 2026-02-16 11:46:08.614 [main] engine.server.login.LoginServer.invalidateCacheList(461) : Player active state is : false
+INFO 2026-02-16 11:46:19.012 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 11:46:39.306 [main] engine.server.login.LoginServer.invalidateCacheList(449) : INVALIDATED : character UUID: 42220
+INFO 2026-02-16 11:46:39.312 [main] engine.server.login.LoginServer.invalidateCacheList(461) : Player active state is : false
+INFO 2026-02-16 11:49:42.478 [main] engine.server.login.LoginServer.invalidateCacheList(449) : INVALIDATED : character UUID: 42220
+INFO 2026-02-16 11:49:42.510 [main] engine.server.login.LoginServer.invalidateCacheList(461) : Player active state is : false
+INFO 2026-02-16 11:51:43.205 [main] engine.server.login.LoginServer.invalidateCacheList(449) : INVALIDATED : character UUID: 42220
+INFO 2026-02-16 11:51:43.210 [main] engine.server.login.LoginServer.invalidateCacheList(461) : Player active state is : false

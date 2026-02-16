@@ -1,0 +1,7 @@
+Exception in thread "main" java.lang.ExceptionInInitializerError
+	at java.lang.J9VMInternals.ensureError(J9VMInternals.java:145)
+	at java.lang.J9VMInternals.recordInitializationFailure(J9VMInternals.java:134)
+Caused by: java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at engine.server.world.WorldServer.<clinit>(WorldServer.java:71)

@@ -1,0 +1,451 @@
+INFO 2026-02-16 11:57:53.788 [main] engine.gameManager.ConfigManager.init(120) : Loading config from environment.
+INFO 2026-02-16 11:57:53.789 [main] engine.gameManager.ConfigManager.init(124) : MB_BIND_ADDR:172.17.0.2
+INFO 2026-02-16 11:57:53.789 [main] engine.gameManager.ConfigManager.init(124) : MB_EXTERNAL_ADDR:0.0.0.0
+INFO 2026-02-16 11:57:53.789 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_ADDRESS:localhost
+INFO 2026-02-16 11:57:53.789 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_PORT:3306
+INFO 2026-02-16 11:57:53.789 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_NAME:magicbane
+INFO 2026-02-16 11:57:53.789 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_USER:magicbox
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_PASS:ArtyomWasHere
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_ADDR:0.0.0.0
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_USER:forumuser
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_PASS:forumpass
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_PORT:6000
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_AUTOREG:TRUE
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_FNAME_REGEX:^[A-Za-z]+$
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_MAJOR_VER:1.2.26.0
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_MINOR_VER:5.26.0
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_NAME:Shadeybane
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_MAPID:162
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_REALMMAP:3000002
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_PORT:8000
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_ACCESS_LVL:ACTIVE
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_WAREHOUSE_PUSH:false
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_MAINTENANCE:false
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_GREETING:Welcome to Shadeybane
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_KEYCLONE_MAX:4
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_USE_RUINS:false
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_AI_CAST_FREQUENCY:1.0
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_AI_AGGRO_RANGE:1.0
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_EXP_RATE:10
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_DROP_RATE:10
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_GOLD_RATE:10
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_EXP_RATE:20
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_DROP_RATE:20
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_GOLD_RATE:20
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_DURATION:2
+INFO 2026-02-16 11:57:53.790 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_MIN_LEVEL:10
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_PRODUCTION_RATE:5
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_SERVERID:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_BOTTOKEN:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ROLEID:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ANNOUNCE:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_SEPTIC:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_CHANGELOG:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_POLITICAL:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_GENERAL:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_FORTOFIX:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_RECRUIT:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_MAGICBOX:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ADMINLOG:8675309
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(132) : Determine current Repo branch
+INFO 2026-02-16 11:57:53.791 [main] engine.gameManager.ConfigManager.init(161) : Compiling regex
+INFO 2026-02-16 11:57:53.791 [main] engine.server.login.LoginServer.init(235) : Initializing Database layer
+INFO 2026-02-16 11:57:53.791 [main] engine.server.login.LoginServer.initDatabaseLayer(296) : Configuring Magicbane to use Database: 'magicbane' on localhost:3306
+INFO 2026-02-16 11:57:55.593 [main] engine.gameManager.DbManager.configureConnectionPool(326) : Database configured with 16 connections
+INFO 2026-02-16 11:57:55.596 [main] engine.server.login.LoginServer.init(238) : Initializing Network
+INFO 2026-02-16 11:57:55.615 [main] engine.server.login.LoginServer.init(241) : Initializing Client Connection Manager
+INFO 2026-02-16 11:57:55.615 [main] engine.server.login.LoginServer.initClientConnectionManager(343) : AUTOCONFIG EXTERNAL IP ADDRESS
+INFO 2026-02-16 11:57:55.880 [main] engine.server.login.LoginServer.initClientConnectionManager(360) : External address: 45.63.65.82:6000
+INFO 2026-02-16 11:57:55.880 [main] engine.server.login.LoginServer.initClientConnectionManager(361) : Internal address: 172.17.0.2:6000
+INFO 2026-02-16 11:57:55.883 [main] engine.net.AbstractConnectionManager.<init>(54) : Shadeybane.ClientConnMan Configured to listen: /172.17.0.2:6000
+INFO 2026-02-16 11:57:55.884 [main] engine.server.login.LoginServer.init(245) : Initializing SessionManager.
+INFO 2026-02-16 11:57:55.884 [main] engine.server.login.LoginServer.init(251) : Initializing PowersManager.
+INFO 2026-02-16 11:57:56.185 [Shadeybane.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_0 with 4 workers
+INFO 2026-02-16 11:57:56.186 [Shadeybane.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_1 with 2 workers
+INFO 2026-02-16 11:57:56.186 [Shadeybane.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_2 with 1 workers
+INFO 2026-02-16 11:57:56.186 [Shadeybane.ClientConnMan] engine.job.JobManager._startup(159) : JM Starting up... 
+INFO 2026-02-16 11:57:58.511 [main] engine.db.handlers.dbRuneBaseHandler.LOAD_ALLOWED_STARTING_RUNES_FOR_BASECLASS(138) : read: 97 cached: 5
+INFO 2026-02-16 11:57:58.513 [main] engine.db.handlers.dbRuneBaseHandler.LOAD_ALLOWED_STARTING_RUNES_FOR_RACE(176) : read: 324 cached: 23
+INFO 2026-02-16 11:57:58.918 [main] engine.db.handlers.dbRaceHandler.LOAD_ALL_RACES(160) : read: 26 cached: 26
+INFO 2026-02-16 11:57:58.921 [main] engine.server.login.LoginServer.init(260) : Initializing Blueprint data.
+INFO 2026-02-16 11:57:58.926 [main] engine.db.handlers.dbBlueprintHandler.LOAD_ALL_BLUEPRINTS(82) : read: 168 cached: 168
+INFO 2026-02-16 11:57:58.926 [main] engine.server.login.LoginServer.init(263) : Loading Kits
+INFO 2026-02-16 11:57:59.006 [main] engine.server.login.LoginServer.init(266) : Initializing ItemBase data.
+INFO 2026-02-16 11:58:00.409 [JobWorker_0_0] engine.server.login.LoginServerMsgHandler.KickToLogin(304) : Kicking to Login. Message: ''
+INFO 2026-02-16 11:58:03.705 [JobWorker_0_3] engine.server.login.LoginServerMsgHandler.KickToLogin(304) : Kicking to Login. Message: ''
+INFO 2026-02-16 11:58:07.079 [JobWorker_0_3] engine.server.login.LoginServerMsgHandler.KickToLogin(304) : Kicking to Login. Message: ''
+INFO 2026-02-16 11:58:12.318 [JobWorker_0_2] engine.server.login.LoginServerMsgHandler.KickToLogin(304) : Kicking to Login. Message: ''
+INFO 2026-02-16 11:58:12.622 [main] engine.db.handlers.dbItemBaseHandler.LOAD_ALL_ITEMBASES(96) : read: 5094 cached: 5094
+INFO 2026-02-16 11:58:12.622 [main] engine.server.login.LoginServer.init(269) : Initializing Race data
+INFO 2026-02-16 11:58:12.721 [main] engine.db.handlers.dbRaceHandler.LOAD_ALL_RACES(160) : read: 26 cached: 26
+INFO 2026-02-16 11:58:12.722 [main] engine.server.login.LoginServer.init(273) : Initializing Errant Guild
+INFO 2026-02-16 11:58:12.725 [main] engine.server.login.LoginServer.init(276) : Loading All Guilds
+INFO 2026-02-16 11:58:12.906 [main] engine.server.login.LoginServer.init(280) : ***Boot Successful***
+INFO 2026-02-16 11:58:13.301 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 11:58:19.978 [JobWorker_0_2] engine.server.login.LoginServerMsgHandler.Login(287) : Shadeyoaks(42218) has successfully logged in from /200.50.136.133:65078
+WARNING 2026-02-16 11:58:30.706 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 3c8893c39720eee74ee04526bde947ad
+WARNING 2026-02-16 11:58:34.006 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: f29f0d30579c5aa11bcfc96c75e4a6ea
+WARNING 2026-02-16 11:58:37.331 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 3ec97f1b085f5b814f8a45bfd76a5233
+WARNING 2026-02-16 11:58:42.606 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 0b97827d2c417c8639051bd7076daea7
+INFO 2026-02-16 12:28:13.309 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 12:33:51.342 [JobWorker_0_2] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:33:51.343 [JobWorker_0_2] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+INFO 2026-02-16 12:34:17.165 [JobWorker_0_2] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:34:17.166 [JobWorker_0_2] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:34:21.345 [JobWorker_0_0] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:34:22.191 [JobWorker_0_2] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:34:22.191 [JobWorker_0_2] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+INFO 2026-02-16 12:34:27.216 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:34:27.221 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+INFO 2026-02-16 12:34:32.244 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:34:32.249 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+INFO 2026-02-16 12:34:37.266 [JobWorker_0_2] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:34:37.270 [JobWorker_0_2] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+INFO 2026-02-16 12:34:42.293 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:34:42.297 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:34:47.167 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:34:47.319 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:34:47.319 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:34:52.192 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:34:52.344 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:34:52.344 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:34:57.222 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:34:59.871 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:34:59.871 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:35:02.250 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:35:04.896 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:35:04.897 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:35:07.271 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:35:09.919 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:35:09.919 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+ERROR 2026-02-16 12:35:10.008 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1548663361 lastopcode: NONE Error Code : -1929617311
+ERROR 2026-02-16 12:35:10.008 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -924830657 lastopcode: NONE Error Code : -1644333289
+WARNING 2026-02-16 12:35:12.298 [JobWorker_0_0] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+ERROR 2026-02-16 12:35:14.976 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 620839819 lastopcode: NONE Error Code : -550254598
+ERROR 2026-02-16 12:35:14.976 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -359072236 lastopcode: NONE Error Code : 1947761339
+ERROR 2026-02-16 12:35:14.976 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -938675092 lastopcode: NONE Error Code : 1947761339
+ERROR 2026-02-16 12:35:14.976 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1997190044 lastopcode: NONE Error Code : 1947761339
+WARNING 2026-02-16 12:35:17.320 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+ERROR 2026-02-16 12:35:19.990 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+ERROR 2026-02-16 12:35:19.991 [JobWorker_0_1] engine.net.client.ClientAuthenticator.calcKeys(129) : java.security.InvalidKeyException: Diffie-Hellman public key is too large
+	at sun.security.util.KeyUtil.validateDHPublicKey(KeyUtil.java:334)
+	at sun.security.util.KeyUtil.validateDHPublicKey(KeyUtil.java:314)
+	at sun.security.util.KeyUtil.validate(KeyUtil.java:179)
+	at com.sun.crypto.provider.DHKeyAgreement.engineDoPhase(DHKeyAgreement.java:219)
+	at javax.crypto.KeyAgreement.doPhase(KeyAgreement.java:567)
+	at engine.net.client.ClientAuthenticator.calcKeys(ClientAuthenticator.java:122)
+	at engine.net.client.ClientAuthenticator.initialize(ClientAuthenticator.java:170)
+	at engine.net.client.ClientConnection.read(ClientConnection.java:122)
+	at engine.net.AbstractConnectionManager.receive(AbstractConnectionManager.java:305)
+	at engine.net.AbstractConnectionManager.access$000(AbstractConnectionManager.java:25)
+	at engine.net.AbstractConnectionManager$ReadOperationHander.doJob(AbstractConnectionManager.java:669)
+	at engine.job.AbstractJob.run(AbstractJob.java:61)
+	at engine.job.AbstractJob.executeJob(AbstractJob.java:75)
+	at engine.job.JobWorker._Run(JobWorker.java:61)
+	at engine.core.ControlledRunnable.run(ControlledRunnable.java:58)
+	at java.lang.Thread.run(Thread.java:832)
+ERROR 2026-02-16 12:35:19.991 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(199) : java.lang.NullPointerException
+	at java.lang.System.arraycopy(Native Method)
+	at engine.net.client.ClientAuthenticator.initialize(ClientAuthenticator.java:177)
+	at engine.net.client.ClientConnection.read(ClientConnection.java:122)
+	at engine.net.AbstractConnectionManager.receive(AbstractConnectionManager.java:305)
+	at engine.net.AbstractConnectionManager.access$000(AbstractConnectionManager.java:25)
+	at engine.net.AbstractConnectionManager$ReadOperationHander.doJob(AbstractConnectionManager.java:669)
+	at engine.job.AbstractJob.run(AbstractJob.java:61)
+	at engine.job.AbstractJob.executeJob(AbstractJob.java:75)
+	at engine.job.JobWorker._Run(JobWorker.java:61)
+	at engine.core.ControlledRunnable.run(ControlledRunnable.java:58)
+	at java.lang.Thread.run(Thread.java:832)
+ERROR 2026-02-16 12:35:19.991 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:35:22.345 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:35:25.037 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:35:25.038 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:35:29.872 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:35:30.062 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:35:30.063 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:35:34.898 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:35:35.093 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:35:35.094 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:35:39.920 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:35:40.113 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:35:40.113 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+ERROR 2026-02-16 12:35:40.146 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 343547908 lastopcode: NONE Error Code : -1857121170
+ERROR 2026-02-16 12:35:40.146 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1790364496 lastopcode: NONE Error Code : 640894767
+ERROR 2026-02-16 12:35:40.146 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1874814109 lastopcode: NONE Error Code : 640894767
+ERROR 2026-02-16 12:35:40.146 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 971211687 lastopcode: NONE Error Code : 640894767
+ERROR 2026-02-16 12:35:40.146 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1298849201 lastopcode: NONE Error Code : 640894767
+ERROR 2026-02-16 12:35:40.147 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1928458077 lastopcode: NONE Error Code : 640894767
+ERROR 2026-02-16 12:35:40.147 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2087404815 lastopcode: NONE Error Code : -1156056592
+ERROR 2026-02-16 12:35:40.147 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -246524921 lastopcode: NONE Error Code : -1156056592
+ERROR 2026-02-16 12:35:40.147 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1335196887 lastopcode: NONE Error Code : -1156056592
+ERROR 2026-02-16 12:35:40.147 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1905606938 lastopcode: NONE Error Code : -1156056592
+ERROR 2026-02-16 12:35:40.147 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1706654662 lastopcode: NONE Error Code : -1156056592
+ERROR 2026-02-16 12:35:40.147 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -872732244 lastopcode: NONE Error Code : -1156056592
+ERROR 2026-02-16 12:35:40.147 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1669698664 lastopcode: NONE Error Code : -1156056592
+ERROR 2026-02-16 12:35:40.148 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1244135023 lastopcode: NONE Error Code : -1156056592
+ERROR 2026-02-16 12:35:40.148 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -126960657 lastopcode: NONE Error Code : 1341959345
+ERROR 2026-02-16 12:35:40.148 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1913912352 lastopcode: NONE Error Code : 1341959345
+ERROR 2026-02-16 12:35:40.148 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1662691825 lastopcode: NONE Error Code : 1341959345
+ERROR 2026-02-16 12:35:40.148 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1090011633 lastopcode: NONE Error Code : 1341959345
+ERROR 2026-02-16 12:35:40.148 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -10295796 lastopcode: NONE Error Code : 1341959345
+ERROR 2026-02-16 12:35:40.148 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 793300506 lastopcode: NONE Error Code : 1341959345
+ERROR 2026-02-16 12:35:40.148 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -531028112 lastopcode: NONE Error Code : 1341959345
+ERROR 2026-02-16 12:35:40.149 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1877092193 lastopcode: NONE Error Code : 1341959345
+ERROR 2026-02-16 12:35:40.149 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 547257562 lastopcode: NONE Error Code : -454992014
+ERROR 2026-02-16 12:35:40.149 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1710133917 lastopcode: NONE Error Code : -454992014
+ERROR 2026-02-16 12:35:40.150 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1474614064 lastopcode: NONE Error Code : -454992014
+ERROR 2026-02-16 12:35:40.150 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1978349227 lastopcode: NONE Error Code : -1333216248
+ERROR 2026-02-16 12:35:40.151 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 872512048 lastopcode: NONE Error Code : 1164799689
+ERROR 2026-02-16 12:35:40.151 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -631589374 lastopcode: NONE Error Code : 1164799689
+ERROR 2026-02-16 12:35:40.151 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -558853674 lastopcode: NONE Error Code : 1164799689
+ERROR 2026-02-16 12:35:40.151 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 498834685 lastopcode: NONE Error Code : 1164799689
+WARNING 2026-02-16 12:35:44.970 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: d76dae2cc48c42f1197f7f16afd9be86
+WARNING 2026-02-16 12:35:49.967 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 5fc1f26b0e0fd7e67f7df2149231dedd
+WARNING 2026-02-16 12:35:49.991 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+WARNING 2026-02-16 12:35:49.991 [JobWorker_0_0] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:35:52.671 [JobWorker_0_2] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:35:52.671 [JobWorker_0_2] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:35:55.039 [JobWorker_0_0] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:35:57.697 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:35:57.698 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:36:00.064 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:36:02.722 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:36:02.723 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:36:05.095 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:36:07.749 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:36:07.750 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:36:10.114 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:36:12.776 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:36:12.776 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+ERROR 2026-02-16 12:36:12.873 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 866987334 lastopcode: NONE Error Code : 1121826515
+ERROR 2026-02-16 12:36:12.874 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -941620969 lastopcode: NONE Error Code : 1822891093
+ERROR 2026-02-16 12:36:12.877 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1900928929 lastopcode: NONE Error Code : 727004312
+ERROR 2026-02-16 12:36:12.877 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 453361873 lastopcode: NONE Error Code : 727004312
+ERROR 2026-02-16 12:36:12.878 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1155889310 lastopcode: NONE Error Code : -1069947047
+ERROR 2026-02-16 12:36:12.878 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 359792368 lastopcode: NONE Error Code : -1069947047
+ERROR 2026-02-16 12:36:12.878 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2134547282 lastopcode: NONE Error Code : -1069947047
+ERROR 2026-02-16 12:36:12.879 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 108833475 lastopcode: NONE Error Code : 1428068890
+ERROR 2026-02-16 12:36:12.880 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 426445445 lastopcode: NONE Error Code : 549844656
+ERROR 2026-02-16 12:36:12.880 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1795093136 lastopcode: NONE Error Code : 549844656
+ERROR 2026-02-16 12:36:12.880 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -117691546 lastopcode: NONE Error Code : 549844656
+ERROR 2026-02-16 12:36:12.880 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -372641629 lastopcode: NONE Error Code : 549844656
+ERROR 2026-02-16 12:36:12.880 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 887770900 lastopcode: NONE Error Code : 549844656
+ERROR 2026-02-16 12:36:12.880 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 667165576 lastopcode: NONE Error Code : 549844656
+ERROR 2026-02-16 12:36:12.880 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 714291758 lastopcode: NONE Error Code : 549844656
+ERROR 2026-02-16 12:36:12.881 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1989737432 lastopcode: NONE Error Code : -1247106703
+ERROR 2026-02-16 12:36:12.882 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2070402778 lastopcode: NONE Error Code : 1250909234
+ERROR 2026-02-16 12:36:12.882 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2065168358 lastopcode: NONE Error Code : 1250909234
+WARNING 2026-02-16 12:36:17.646 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 504025187d0075aa3a9fb26170f6c20b
+WARNING 2026-02-16 12:36:22.673 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:36:22.826 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:36:22.826 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:36:27.699 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:36:27.869 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:36:27.869 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:36:32.726 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:36:32.892 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:36:32.892 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:36:37.752 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:36:37.916 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:36:37.916 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:36:42.777 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:36:42.942 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:36:42.942 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:36:47.799 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 91850697d514ca123feecd9a9ad5e0a8
+INFO 2026-02-16 12:36:47.966 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:36:47.967 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:36:52.827 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:36:52.993 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:36:52.994 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:36:57.870 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:36:58.019 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:36:58.019 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:37:02.897 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:37:03.042 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:37:03.043 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+ERROR 2026-02-16 12:37:03.171 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1485324946 lastopcode: NONE Error Code : 1698645260
+ERROR 2026-02-16 12:37:03.172 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1964291909 lastopcode: NONE Error Code : -98306099
+WARNING 2026-02-16 12:37:07.917 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+ERROR 2026-02-16 12:37:08.161 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2049322016 lastopcode: NONE Error Code : 517386994
+ERROR 2026-02-16 12:37:08.162 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -894706956 lastopcode: NONE Error Code : -1279564365
+ERROR 2026-02-16 12:37:08.162 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -881700792 lastopcode: NONE Error Code : -1279564365
+ERROR 2026-02-16 12:37:08.162 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 615829823 lastopcode: NONE Error Code : -1279564365
+ERROR 2026-02-16 12:37:08.162 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1035507426 lastopcode: NONE Error Code : -1279564365
+ERROR 2026-02-16 12:37:08.162 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -331608770 lastopcode: NONE Error Code : -1279564365
+ERROR 2026-02-16 12:37:08.162 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1846070418 lastopcode: NONE Error Code : -1279564365
+ERROR 2026-02-16 12:37:08.162 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1801070598 lastopcode: NONE Error Code : -1279564365
+ERROR 2026-02-16 12:37:08.162 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 340257164 lastopcode: NONE Error Code : -1279564365
+ERROR 2026-02-16 12:37:08.163 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1868085210 lastopcode: NONE Error Code : 1218451572
+ERROR 2026-02-16 12:37:08.163 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1287388305 lastopcode: NONE Error Code : 1218451572
+ERROR 2026-02-16 12:37:08.163 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1974904934 lastopcode: NONE Error Code : 1218451572
+ERROR 2026-02-16 12:37:08.163 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1144064610 lastopcode: NONE Error Code : 1218451572
+ERROR 2026-02-16 12:37:08.163 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 404197687 lastopcode: NONE Error Code : 1218451572
+WARNING 2026-02-16 12:37:12.943 [JobWorker_0_0] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:37:13.135 [JobWorker_0_2] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:37:13.136 [JobWorker_0_2] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+ERROR 2026-02-16 12:37:13.163 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1640744958 lastopcode: NONE Error Code : 1760092942
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1956350396 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2083391831 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2078122597 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1476292922 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1486802611 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1479925753 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1673006490 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1966036992 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -100360218 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 13747543 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 334231098 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -847041940 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1913843386 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1654385677 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 684994426 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1319085963 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.164 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -459609154 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.165 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 382502555 lastopcode: NONE Error Code : -36858417
+ERROR 2026-02-16 12:37:13.165 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 81833189 lastopcode: NONE Error Code : -1833809776
+ERROR 2026-02-16 12:37:13.165 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -775528211 lastopcode: NONE Error Code : -1833809776
+ERROR 2026-02-16 12:37:13.165 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1048726153 lastopcode: NONE Error Code : -1833809776
+ERROR 2026-02-16 12:37:13.165 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -21445360 lastopcode: NONE Error Code : -1833809776
+ERROR 2026-02-16 12:37:13.165 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 154253657 lastopcode: NONE Error Code : -1833809776
+ERROR 2026-02-16 12:37:13.165 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 231412013 lastopcode: NONE Error Code : -1833809776
+ERROR 2026-02-16 12:37:13.165 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 464607070 lastopcode: NONE Error Code : -1833809776
+ERROR 2026-02-16 12:37:13.167 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1791212094 lastopcode: NONE Error Code : -1833809776
+ERROR 2026-02-16 12:37:13.167 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2135302415 lastopcode: NONE Error Code : -1132745198
+ERROR 2026-02-16 12:37:13.167 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1150569363 lastopcode: NONE Error Code : -1132745198
+ERROR 2026-02-16 12:37:13.167 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 467489637 lastopcode: NONE Error Code : -1132745198
+ERROR 2026-02-16 12:37:13.167 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1325904409 lastopcode: NONE Error Code : -1132745198
+ERROR 2026-02-16 12:37:13.167 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1675454915 lastopcode: NONE Error Code : -1132745198
+ERROR 2026-02-16 12:37:13.167 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1923538423 lastopcode: NONE Error Code : -1132745198
+ERROR 2026-02-16 12:37:13.167 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1223558293 lastopcode: NONE Error Code : -1132745198
+ERROR 2026-02-16 12:37:13.167 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -60338823 lastopcode: NONE Error Code : -1132745198
+ERROR 2026-02-16 12:37:13.167 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -909243413 lastopcode: NONE Error Code : -1132745198
+ERROR 2026-02-16 12:37:13.167 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1595761619 lastopcode: NONE Error Code : -1132745198
+ERROR 2026-02-16 12:37:13.168 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1532030910 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.168 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 825112573 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.168 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 957258324 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.168 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 613302315 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.168 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 993504896 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.168 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -79944425 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.168 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 759022765 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.168 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 993135554 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.168 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1910905158 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.168 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1648613689 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.168 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -387640791 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.169 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1392392676 lastopcode: NONE Error Code : 1365270739
+ERROR 2026-02-16 12:37:13.169 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -79363569 lastopcode: NONE Error Code : -431680620
+ERROR 2026-02-16 12:37:13.169 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2054314307 lastopcode: NONE Error Code : -431680620
+ERROR 2026-02-16 12:37:13.169 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1401557672 lastopcode: NONE Error Code : -431680620
+ERROR 2026-02-16 12:37:13.169 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1309859558 lastopcode: NONE Error Code : -431680620
+ERROR 2026-02-16 12:37:13.169 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1201513451 lastopcode: NONE Error Code : -431680620
+ERROR 2026-02-16 12:37:13.169 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 984787753 lastopcode: NONE Error Code : -431680620
+ERROR 2026-02-16 12:37:13.169 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1524411279 lastopcode: NONE Error Code : -431680620
+ERROR 2026-02-16 12:37:13.169 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -777051894 lastopcode: NONE Error Code : -431680620
+ERROR 2026-02-16 12:37:13.169 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -895937530 lastopcode: NONE Error Code : -431680620
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -131791174 lastopcode: NONE Error Code : -431680620
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 28028521 lastopcode: NONE Error Code : -1309904854
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1596986699 lastopcode: NONE Error Code : -1309904854
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1099210550 lastopcode: NONE Error Code : -1309904854
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 105610517 lastopcode: NONE Error Code : -1309904854
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1644637560 lastopcode: NONE Error Code : -1309904854
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1809539396 lastopcode: NONE Error Code : -1309904854
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1855272780 lastopcode: NONE Error Code : -1309904854
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -354141510 lastopcode: NONE Error Code : -1309904854
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1378229375 lastopcode: NONE Error Code : -1309904854
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1023496910 lastopcode: NONE Error Code : -1309904854
+ERROR 2026-02-16 12:37:13.170 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1938544806 lastopcode: NONE Error Code : -1309904854
+ERROR 2026-02-16 12:37:13.171 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1131486514 lastopcode: NONE Error Code : 1188111083
+ERROR 2026-02-16 12:37:13.171 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -479088131 lastopcode: NONE Error Code : 1188111083
+ERROR 2026-02-16 12:37:13.171 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -12592369 lastopcode: NONE Error Code : 1188111083
+ERROR 2026-02-16 12:37:13.171 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1413893124 lastopcode: NONE Error Code : 1188111083
+ERROR 2026-02-16 12:37:13.171 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -516021744 lastopcode: NONE Error Code : 1188111083
+ERROR 2026-02-16 12:37:13.171 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1925637091 lastopcode: NONE Error Code : 1188111083
+ERROR 2026-02-16 12:37:13.171 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -971935681 lastopcode: NONE Error Code : 1188111083
+ERROR 2026-02-16 12:37:13.171 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 55561367 lastopcode: NONE Error Code : 1188111083
+ERROR 2026-02-16 12:37:13.171 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : 1188111083
+ERROR 2026-02-16 12:37:13.171 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : 1188111083
+ERROR 2026-02-16 12:37:13.171 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : 1188111083
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.172 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : -608840276
+ERROR 2026-02-16 12:37:13.173 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : 1889175661
+ERROR 2026-02-16 12:37:13.173 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : 1889175661
+ERROR 2026-02-16 12:37:13.173 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : 1889175661
+ERROR 2026-02-16 12:37:13.173 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : 1889175661
+ERROR 2026-02-16 12:37:13.173 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : 1889175661
+ERROR 2026-02-16 12:37:13.173 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1386083498 lastopcode: NONE Error Code : 1889175661
+ERROR 2026-02-16 12:37:13.173 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1204729581 lastopcode: NONE Error Code : 1889175661
+INFO 2026-02-16 12:37:14.224 [JobWorker_0_3] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 12:37:14.225 [JobWorker_0_3] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 12:37:17.968 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+WARNING 2026-02-16 12:37:22.995 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+WARNING 2026-02-16 12:37:28.020 [JobWorker_0_0] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+WARNING 2026-02-16 12:37:33.044 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+WARNING 2026-02-16 12:37:33.470 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: da753cdf9c4d688a2a812227275586df
+WARNING 2026-02-16 12:37:39.262 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 75fcc8dad874a0bfe4ac07cb58437359
+WARNING 2026-02-16 12:37:43.198 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 9ce3315b9823d213adb761a9ba9c1da7
+WARNING 2026-02-16 12:37:43.198 [JobWorker_0_0] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+WARNING 2026-02-16 12:37:44.225 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 12:58:13.408 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+ERROR 2026-02-16 13:09:26.331 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+ERROR 2026-02-16 13:09:39.382 [JobWorker_0_3] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+ERROR 2026-02-16 13:09:49.440 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -231444544 lastopcode: NONE Error Code : 1392000815
+ERROR 2026-02-16 13:09:49.440 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2116207024 lastopcode: NONE Error Code : 1392000815
+ERROR 2026-02-16 13:09:49.440 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -152270031 lastopcode: NONE Error Code : 1392000815
+ERROR 2026-02-16 13:09:49.440 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1934697586 lastopcode: NONE Error Code : 1392000815
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1606157312 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -544575768 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1545591449 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -506598449 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2073753668 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -186572563 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -221125059 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2143110948 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -316645942 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1188732684 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1413686234 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1184135683 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1087121267 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1561738757 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.441 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1350573353 lastopcode: NONE Error Code : -404950544
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1724606431 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -467641479 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -209934707 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1463352319 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1847932668 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1883046299 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2092904771 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 125506419 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1779246406 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 337044101 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -503103529 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1647547808 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1498015628 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.442 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 484705084 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.443 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -644978879 lastopcode: NONE Error Code : 2093065393
+ERROR 2026-02-16 13:09:49.443 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1698947918 lastopcode: NONE Error Code : 296114034
+WARNING 2026-02-16 13:09:56.333 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+ERROR 2026-02-16 13:10:05.488 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 13:10:09.383 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+ERROR 2026-02-16 13:10:18.541 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 13:10:22.437 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 91f98af591751f82b19889428f84bc3a
+WARNING 2026-02-16 13:10:35.489 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+WARNING 2026-02-16 13:10:48.542 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 13:28:13.432 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 13:58:13.496 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 14:10:55.700 [JobWorker_0_1] engine.server.login.LoginServerMsgHandler.Login(287) : Shadeyoaks(42218) has successfully logged in from /200.50.136.133:63666
+INFO 2026-02-16 14:28:14.113 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 14:29:20.398 [main] engine.server.login.LoginServer.invalidateCacheList(449) : INVALIDATED : character UUID: 42220
+INFO 2026-02-16 14:29:21.774 [main] engine.server.login.LoginServer.invalidateCacheList(461) : Player active state is : false

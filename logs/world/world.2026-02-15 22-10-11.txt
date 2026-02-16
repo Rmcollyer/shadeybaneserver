@@ -1,0 +1,201 @@
+INFO 2026-02-15 22:10:11.598 [main] engine.gameManager.ConfigManager.init(120) : Loading config from environment.
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_BIND_ADDR:172.17.0.2
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_EXTERNAL_ADDR:0.0.0.0
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_ADDRESS:localhost
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_PORT:3306
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_NAME:magicbane
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_USER:magicbox
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_PASS:ArtyomWasHere
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_ADDR:0.0.0.0
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_USER:forumuser
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_PASS:forumpass
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_PORT:6000
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_AUTOREG:TRUE
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_FNAME_REGEX:^[A-Za-z]+$
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_MAJOR_VER:1.2.26.0
+INFO 2026-02-15 22:10:11.599 [main] engine.gameManager.ConfigManager.init(124) : MB_MINOR_VER:5.26.0
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_NAME:MagicBox
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_MAPID:162
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_REALMMAP:3000002
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_PORT:8000
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_ACCESS_LVL:ACTIVE
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_WAREHOUSE_PUSH:false
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_MAINTENANCE:false
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_GREETING:Welcome to Shadowbane
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_KEYCLONE_MAX:4
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_USE_RUINS:false
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_AI_CAST_FREQUENCY:1.0
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_AI_AGGRO_RANGE:1.0
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_EXP_RATE:1.0
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_DROP_RATE:1.0
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_GOLD_RATE:1.0
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_EXP_RATE:2.0
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_DROP_RATE:2.0
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_GOLD_RATE:2.0
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_DURATION:2
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_MIN_LEVEL:10
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_PRODUCTION_RATE:0.5
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_SERVERID:8675309
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_BOTTOKEN:8675309
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ROLEID:8675309
+INFO 2026-02-15 22:10:11.600 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ANNOUNCE:8675309
+INFO 2026-02-15 22:10:11.601 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_SEPTIC:8675309
+INFO 2026-02-15 22:10:11.601 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_CHANGELOG:8675309
+INFO 2026-02-15 22:10:11.601 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_POLITICAL:8675309
+INFO 2026-02-15 22:10:11.601 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_GENERAL:8675309
+INFO 2026-02-15 22:10:11.601 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_FORTOFIX:8675309
+INFO 2026-02-15 22:10:11.601 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_RECRUIT:8675309
+INFO 2026-02-15 22:10:11.601 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_MAGICBOX:8675309
+INFO 2026-02-15 22:10:11.601 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ADMINLOG:8675309
+INFO 2026-02-15 22:10:11.601 [main] engine.gameManager.ConfigManager.init(132) : Determine current Repo branch
+INFO 2026-02-15 22:10:11.601 [main] engine.gameManager.ConfigManager.init(161) : Compiling regex
+INFO 2026-02-15 22:10:11.635 [main] engine.server.world.WorldServer.init(291) : MAGICBANE SERVER GREETING:
+INFO 2026-02-15 22:10:11.636 [main] engine.server.world.WorldServer.init(292) : Welcome to Shadowbane
+INFO 2026-02-15 22:10:11.636 [main] engine.server.world.WorldServer.init(294) : Initialize network protocol
+INFO 2026-02-15 22:10:11.822 [main] engine.server.world.WorldServer.init(297) : Initialize database layer
+INFO 2026-02-15 22:10:11.822 [main] engine.server.world.WorldServer.initDatabaselayer(521) : Configuring GameObjectManager to use Database: 'magicbane' on localhost:3306
+INFO 2026-02-15 22:10:12.808 [main] engine.gameManager.DbManager.configureConnectionPool(326) : Database configured with 16 connections
+INFO 2026-02-15 22:10:12.810 [main] engine.server.world.WorldServer.init(300) : Starting network Dispatcher
+INFO 2026-02-15 22:10:12.812 [main] engine.net.MessageDispatcher.<init>(60) :  Dispatcher thread has started!
+INFO 2026-02-15 22:10:12.812 [main] engine.server.world.WorldServer.init(303) : Setting cross server session behavior
+INFO 2026-02-15 22:10:12.813 [main] engine.server.world.WorldServer.init(306) : Starting Item Production thread
+INFO 2026-02-15 22:10:12.814 [main] engine.server.world.WorldServer.init(309) : Initializing Errant Guild
+INFO 2026-02-15 22:10:12.817 [main] engine.server.world.WorldServer.init(312) : Initializing PowersManager.
+INFO 2026-02-15 22:10:13.903 [main] engine.server.world.WorldServer.init(315) : Initializing granted Skills for Runes
+INFO 2026-02-15 22:10:13.908 [main] engine.server.world.WorldServer.init(318) : Initializing Player Friends
+INFO 2026-02-15 22:10:13.922 [main] engine.server.world.WorldServer.init(321) : Initializing NPC Profits
+INFO 2026-02-15 22:10:13.932 [main] engine.server.world.WorldServer.init(324) : Initializing Petition Table
+INFO 2026-02-15 22:10:13.952 [main] engine.server.world.WorldServer.init(327) : Initializing MeshBounds
+INFO 2026-02-15 22:10:13.973 [main] engine.db.handlers.dbBuildingHandler.LOAD_MESH_BOUNDS(610) : read: 758 cached: 758
+INFO 2026-02-15 22:10:13.974 [main] engine.server.world.WorldServer.init(330) : Loading ItemBases
+INFO 2026-02-15 22:10:22.389 [main] engine.db.handlers.dbItemBaseHandler.LOAD_ALL_ITEMBASES(96) : read: 5094 cached: 5094
+INFO 2026-02-15 22:10:22.389 [main] engine.server.world.WorldServer.init(333) : Loading PromotionClasses
+INFO 2026-02-15 22:10:22.476 [main] engine.server.world.WorldServer.init(336) : Loading NPC and Mob Rune Sets
+INFO 2026-02-15 22:10:22.599 [main] engine.db.handlers.dbItemBaseHandler.LOAD_RUNES_FOR_NPC_AND_MOBS(134) : read: 6948 cached: 5341
+INFO 2026-02-15 22:10:22.599 [main] engine.server.world.WorldServer.init(339) : Loading Booty Sets
+INFO 2026-02-15 22:10:22.866 [main] engine.db.handlers.dbLootHandler.LOAD_BOOTY_TABLES(220) : read: 22745 cached: 5798
+INFO 2026-02-15 22:10:22.867 [main] engine.server.world.WorldServer.init(343) : Initializing Loot Manager
+INFO 2026-02-15 22:10:22.898 [main] engine.db.handlers.dbLootHandler.LOAD_GEN_ITEM_TABLES(65) : read: 614 cached: 64
+INFO 2026-02-15 22:10:22.942 [main] engine.db.handlers.dbLootHandler.LOAD_ITEM_TABLES(104) : read: 3099 cached: 216
+INFO 2026-02-15 22:10:22.967 [main] engine.db.handlers.dbLootHandler.LOAD_MOD_TABLES(143) : read: 746 cached: 158
+INFO 2026-02-15 22:10:23.053 [main] engine.db.handlers.dbLootHandler.LOAD_MOD_TYPE_TABLES(182) : read: 2771 cached: 264
+INFO 2026-02-15 22:10:23.306 [main] engine.db.handlers.dbRuneBaseHandler.LOAD_ALLOWED_STARTING_RUNES_FOR_BASECLASS(138) : read: 97 cached: 5
+INFO 2026-02-15 22:10:23.307 [main] engine.db.handlers.dbRuneBaseHandler.LOAD_ALLOWED_STARTING_RUNES_FOR_RACE(176) : read: 324 cached: 23
+INFO 2026-02-15 22:10:23.339 [main] engine.db.handlers.dbRaceHandler.LOAD_ALL_RACES(160) : read: 26 cached: 26
+INFO 2026-02-15 22:10:23.341 [main] engine.server.world.WorldServer.init(351) : Loading MobBases.
+INFO 2026-02-15 22:10:24.020 [main] engine.server.world.WorldServer.init(354) : Loading Mob Powers
+INFO 2026-02-15 22:10:24.037 [main] engine.db.handlers.dbPowerHandler.LOAD_MOB_POWERS(124) : read: 5373 cached: 986
+INFO 2026-02-15 22:10:24.037 [main] engine.server.world.WorldServer.init(357) : Loading item enchants
+INFO 2026-02-15 22:10:24.040 [main] engine.server.world.WorldServer.init(360) : Loading zone extent cache
+INFO 2026-02-15 22:10:24.044 [main] engine.server.world.WorldServer.init(363) : Loading Realms
+INFO 2026-02-15 22:10:24.048 [main] engine.db.handlers.dbRealmHandler.LOAD_ALL_REALMS(48) : read: 25 cached: 25
+INFO 2026-02-15 22:10:24.048 [main] engine.server.world.WorldServer.init(366) : Loading RealmMap
+INFO 2026-02-15 22:10:24.149 [main] engine.util.MapLoader.loadMap(71) : Realmmap: mb.data/realmmaps/3000002.png
+INFO 2026-02-15 22:10:24.149 [main] engine.util.MapLoader.loadMap(72) : 262144 pixels processed in 99 milis
+INFO 2026-02-15 22:10:24.149 [main] engine.util.MapLoader.loadMap(73) : 46833 realm pixels written 
+INFO 2026-02-15 22:10:24.149 [main] engine.server.world.WorldServer.init(369) : Loading Kits
+INFO 2026-02-15 22:10:24.153 [main] engine.server.world.WorldServer.init(372) : Loading World Grid
+INFO 2026-02-15 22:10:24.243 [main] engine.server.world.WorldServer.init(375) : Starting InterestManager.
+INFO 2026-02-15 22:10:24.244 [main] engine.InterestManagement.InterestManager.<init>(42) :  Interest Management thread is running.
+INFO 2026-02-15 22:10:24.244 [main] engine.server.world.WorldServer.init(378) : Loading blueprint data.
+INFO 2026-02-15 22:10:24.255 [main] engine.db.handlers.dbBuildingHandler.LOAD_ALL_STATIC_COLLIDERS(645) : read: 258 cached: 23
+INFO 2026-02-15 22:10:24.352 [main] engine.db.handlers.dbBuildingHandler.LOAD_BUILDING_REGIONS(585) : read: 4377 cached: 758
+INFO 2026-02-15 22:10:24.363 [main] engine.db.handlers.dbBlueprintHandler.LOAD_ALL_DOOR_NUMBERS(45) : read: 426 cached: 426
+INFO 2026-02-15 22:10:24.366 [main] engine.db.handlers.dbBlueprintHandler.LOAD_ALL_BLUEPRINTS(82) : read: 168 cached: 168
+INFO 2026-02-15 22:10:24.366 [main] engine.server.world.WorldServer.init(384) : Initializing Heightmap data
+INFO 2026-02-15 22:10:27.134 [main] engine.InterestManagement.HeightMap.loadAlHeightMaps(525) : 179 Heightmaps cached.
+INFO 2026-02-15 22:10:27.134 [main] engine.server.world.WorldServer.init(387) : Loading Race data
+INFO 2026-02-15 22:10:27.164 [main] engine.db.handlers.dbRaceHandler.LOAD_ALL_RACES(160) : read: 26 cached: 26
+INFO 2026-02-15 22:10:27.164 [main] engine.server.world.WorldServer.init(391) : Loading building slot/stuck location data.
+INFO 2026-02-15 22:10:27.205 [main] engine.server.world.WorldServer.init(398) : Starting Data Warehouse
+INFO 2026-02-15 22:10:27.205 [main] engine.db.archive.DataWarehouse.<init>(39) : Warehouse Remote Connection disabled along with push
+INFO 2026-02-15 22:10:27.206 [main] engine.server.world.WorldServer.init(401) : Loading Minion Bases.
+INFO 2026-02-15 22:10:27.206 [main] engine.server.world.WorldServer.init(404) : Loading Pirate Names.
+INFO 2026-02-15 22:10:27.206 [DataWarehouse] engine.db.archive.DataWarehouse.run(222) : DataWarehouse is running.
+INFO 2026-02-15 22:10:27.215 [main] engine.db.handlers.dbNPCHandler.LOAD_PIRATE_NAMES(307) : names read: 2788 for 24 mobBases
+INFO 2026-02-15 22:10:27.215 [main] engine.server.world.WorldServer.init(407) : Loading Support Types
+INFO 2026-02-15 22:10:28.295 [main] engine.objects.City.setParent(642) : Aeldreth Havens created custom heightmap
+ERROR 2026-02-15 22:10:32.130 [main] engine.gameManager.NPCManager.slotCharacterInBuilding(344) : No available slot for NPC: 15551
+WARNING 2026-02-15 22:10:32.182 [main] engine.objects.MobLoot.generateId(107) : Only 10,000 Id numbers remain useable. Server restart suggested.
+ERROR 2026-02-15 22:10:32.190 [main] engine.gameManager.NPCManager.slotCharacterInBuilding(344) : No available slot for NPC: 15895
+ERROR 2026-02-15 22:10:32.218 [main] engine.gameManager.NPCManager.slotCharacterInBuilding(344) : No available slot for NPC: 16056
+INFO 2026-02-15 22:10:34.403 [main] engine.objects.City.setParent(642) : Khan'Ov Srekel created custom heightmap
+ERROR 2026-02-15 22:10:34.435 [main] engine.gameManager.NPCManager.slotCharacterInBuilding(344) : No available slot for NPC: 31969
+INFO 2026-02-15 22:10:35.138 [main] engine.objects.MobLoot.generateId(114) : -20000 of -2147483648 Id numbers consumed.
+INFO 2026-02-15 22:10:35.217 [main] engine.objects.City.setParent(642) : Perdition created custom heightmap
+INFO 2026-02-15 22:10:35.234 [main] engine.objects.City.setParent(642) : Bastion created custom heightmap
+INFO 2026-02-15 22:10:35.862 [main] engine.objects.City.setParent(642) : All-Father's Rest created custom heightmap
+INFO 2026-02-15 22:10:36.852 [main] engine.objects.MobLoot.generateId(114) : -30000 of -2147483648 Id numbers consumed.
+INFO 2026-02-15 22:10:36.858 [main] engine.server.world.WorldServer.getWorldBuildingsMobsNPCs(634) : time to load: 9345 ms
+INFO 2026-02-15 22:10:36.858 [main] engine.server.world.WorldServer.init(417) : Configuring realm serialization data
+INFO 2026-02-15 22:10:36.858 [main] engine.server.world.WorldServer.init(420) : Loading Mine data.
+INFO 2026-02-15 22:10:36.872 [main] engine.server.world.WorldServer.init(423) : Loading Shrine data.
+INFO 2026-02-15 22:10:36.873 [main] engine.server.world.WorldServer.init(426) : Initialize Resource type lookup
+INFO 2026-02-15 22:10:36.873 [main] engine.server.world.WorldServer.init(429) : Loading Warehouse data.
+INFO 2026-02-15 22:10:36.874 [main] engine.server.world.WorldServer.init(432) : Loading Runegate data.
+INFO 2026-02-15 22:10:36.879 [main] engine.server.world.WorldServer.init(435) : Loading Max Skills for Trainers
+INFO 2026-02-15 22:10:36.887 [main] engine.server.world.WorldServer.init(441) : Loading All Players from database to Server Cache
+INFO 2026-02-15 22:10:36.889 [main] engine.server.world.WorldServer.init(452) : Loading All Players took 2 ms.
+INFO 2026-02-15 22:10:36.889 [main] engine.server.world.WorldServer.init(456) : Loading Player Heraldries
+INFO 2026-02-15 22:10:36.904 [main] engine.server.world.WorldServer.init(459) : Running Heraldry Audit for Deleted Players
+INFO 2026-02-15 22:10:36.904 [main] engine.server.world.WorldServer.init(463) : Starting Mob AI Thread
+INFO 2026-02-15 22:10:36.905 [main] engine.mobileAI.Threads.MobAIThread.<init>(20) :  MobAIThread thread has started!
+INFO 2026-02-15 22:10:36.905 [main] engine.server.world.WorldServer.init(474) : World data loaded.
+INFO 2026-02-15 22:10:36.905 [main] engine.server.world.WorldServer.init(478) : Default access level set to ACTIVE
+INFO 2026-02-15 22:10:36.905 [main] engine.server.world.WorldServer.init(480) : Initializing Network
+INFO 2026-02-15 22:10:36.936 [main] engine.server.world.WorldServer.init(483) : Initializing Client Connection Manager
+INFO 2026-02-15 22:10:36.936 [main] engine.server.world.WorldServer.initClientConnectionManager(257) : AUTOCONFIG EXTERNAL IP ADDRESS
+INFO 2026-02-15 22:10:37.090 [main] engine.server.world.WorldServer.initClientConnectionManager(274) : External address: 45.63.65.82:8000
+INFO 2026-02-15 22:10:37.091 [main] engine.server.world.WorldServer.initClientConnectionManager(275) : Internal address: 172.17.0.2:8000
+INFO 2026-02-15 22:10:37.096 [main] engine.net.AbstractConnectionManager.<init>(54) : MagicBox.ClientConnMan Configured to listen: /172.17.0.2:8000
+INFO 2026-02-15 22:10:37.096 [main] engine.server.world.WorldServer.init(487) : Starting Mob Respawn Thread
+INFO 2026-02-15 22:10:37.096 [main] engine.mobileAI.Threads.MobRespawnThread.<init>(30) :  MobRespawnThread thread has started!
+INFO 2026-02-15 22:10:37.097 [main] engine.gameManager.MaintenanceManager.dailyMaintenance(313) : Maintenance has started
+INFO 2026-02-15 22:10:37.097 [main] engine.gameManager.MaintenanceManager.dailyMaintenance(320) : Maintenance Costings: DISABLED
+INFO 2026-02-15 22:10:37.097 [main] engine.gameManager.MaintenanceManager.dailyMaintenance(322) : Maintenance has completed!
+INFO 2026-02-15 22:10:37.097 [main] engine.server.world.WorldServer.init(494) : Starting Orphan Item Purge
+INFO 2026-02-15 22:10:37.097 [main] engine.server.world.WorldServer.init(499) : Processing mine window.
+INFO 2026-02-15 22:10:37.100 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : The Blood Sands's Mine is now Active!
+INFO 2026-02-15 22:10:37.100 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Holloch Forest's Mine is now Active!
+INFO 2026-02-15 22:10:37.100 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Kralgaar Holm's Mine is now Active!
+INFO 2026-02-15 22:10:37.100 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Kharsoom's Mine is now Active!
+INFO 2026-02-15 22:10:37.100 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Ymur's Crown's Mine is now Active!
+INFO 2026-02-15 22:10:37.100 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Fellgrim Forest's Mine is now Active!
+INFO 2026-02-15 22:10:37.100 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Bone Marches's Mine is now Active!
+INFO 2026-02-15 22:10:37.100 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : The Black Bog's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Plain of Ashes's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Thollok Marsh's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Greensward Pyre's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Jotensgaard's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Tainted Swamp's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Braedoch Highlands's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Southern Battleground's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : The Doomplain's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Phaedra's Prize's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Leth'khalivar Desert's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Aurrochs Skrae's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Ragnir Holm's Mine is now Active!
+INFO 2026-02-15 22:10:37.101 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Vale of Nar Addad's Mine is now Active!
+INFO 2026-02-15 22:10:37.102 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Western Battleground's Mine is now Active!
+INFO 2026-02-15 22:10:37.102 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Doomhorn Skrae's Mine is now Active!
+INFO 2026-02-15 22:10:37.102 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Hregend Wildlands's Mine is now Active!
+INFO 2026-02-15 22:10:37.102 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Ashfell Plain's Mine is now Active!
+INFO 2026-02-15 22:10:37.102 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Grimscairne's Mine is now Active!
+INFO 2026-02-15 22:10:37.102 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Ecklund Wilds's Mine is now Active!
+INFO 2026-02-15 22:10:37.102 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Derros Plains's Mine is now Active!
+INFO 2026-02-15 22:10:37.102 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Sevaath Mere's Mine is now Active!
+INFO 2026-02-15 22:10:37.102 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Aedroch Highlands's Mine is now Active!
+INFO 2026-02-15 22:10:37.104 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Valkos Wilds's Mine is now Active!
+INFO 2026-02-15 22:10:37.104 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Aerath Hellendroth's Mine is now Active!
+INFO 2026-02-15 22:10:37.104 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Hethland Holm's Mine is now Active!
+INFO 2026-02-15 22:10:37.104 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Aeran Belendor's Mine is now Active!
+INFO 2026-02-15 22:10:37.104 [main] engine.workthreads.HourlyJobThread.mineWindowOpen(121) : Pandemonium's Mine is now Active!
+INFO 2026-02-15 22:10:37.122 [main] engine.server.world.WorldServer.init(507) : Bootstrap time was 0 hours 00 minutes 26 seconds
+INFO 2026-02-15 22:10:37.122 [main] engine.server.world.WorldServer.init(511) : Running garbage collection...
+INFO 2026-02-15 22:10:37.932 [MagicBox.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_0 with 4 workers
+INFO 2026-02-15 22:10:37.933 [MagicBox.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_1 with 2 workers
+INFO 2026-02-15 22:10:37.933 [MagicBox.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_2 with 1 workers
+INFO 2026-02-15 22:10:37.933 [MagicBox.ClientConnMan] engine.job.JobManager._startup(159) : JM Starting up... 
+INFO 2026-02-15 22:10:37.988 [warehousePush] engine.workthreads.WarehousePushThread.run(346) : WAREHOUSEPUSH DISABLED: EARLY EXIT
+INFO 2026-02-15 22:10:38.283 [purgeOrphans] engine.workthreads.PurgeOprhans.run(62) : Thread is exiting with 0 items deleted
+INFO 2026-02-15 22:25:38.004 [warehousePush] engine.workthreads.WarehousePushThread.run(346) : WAREHOUSEPUSH DISABLED: EARLY EXIT

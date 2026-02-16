@@ -1,0 +1,576 @@
+INFO 2026-02-16 00:34:10.831 [main] engine.gameManager.ConfigManager.init(120) : Loading config from environment.
+INFO 2026-02-16 00:34:10.832 [main] engine.gameManager.ConfigManager.init(124) : MB_BIND_ADDR:172.17.0.2
+INFO 2026-02-16 00:34:10.832 [main] engine.gameManager.ConfigManager.init(124) : MB_EXTERNAL_ADDR:0.0.0.0
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_ADDRESS:localhost
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_PORT:3306
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_NAME:magicbane
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_USER:magicbox
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_DATABASE_PASS:ArtyomWasHere
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_ADDR:0.0.0.0
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_USER:forumuser
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_WAREHOUSE_PASS:forumpass
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_PORT:6000
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_AUTOREG:TRUE
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_LOGIN_FNAME_REGEX:^[A-Za-z]+$
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_MAJOR_VER:1.2.26.0
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_MINOR_VER:5.26.0
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_NAME:Shadeybane
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_MAPID:162
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_REALMMAP:3000002
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_PORT:8000
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_ACCESS_LVL:ACTIVE
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_WAREHOUSE_PUSH:false
+INFO 2026-02-16 00:34:10.833 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_MAINTENANCE:false
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_GREETING:Welcome to Shadeybane
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_WORLD_KEYCLONE_MAX:4
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_USE_RUINS:false
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_AI_CAST_FREQUENCY:1.0
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_AI_AGGRO_RANGE:1.0
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_EXP_RATE:10
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_DROP_RATE:10
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_NORMAL_GOLD_RATE:10
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_EXP_RATE:20
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_DROP_RATE:20
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_GOLD_RATE:20
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_DURATION:2
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_HOTZONE_MIN_LEVEL:10
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_PRODUCTION_RATE:5
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_SERVERID:8675309
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_BOTTOKEN:8675309
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ROLEID:8675309
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ANNOUNCE:8675309
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_SEPTIC:8675309
+INFO 2026-02-16 00:34:10.834 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_CHANGELOG:8675309
+INFO 2026-02-16 00:34:10.835 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_POLITICAL:8675309
+INFO 2026-02-16 00:34:10.835 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_GENERAL:8675309
+INFO 2026-02-16 00:34:10.835 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_FORTOFIX:8675309
+INFO 2026-02-16 00:34:10.835 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_RECRUIT:8675309
+INFO 2026-02-16 00:34:10.835 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_MAGICBOX:8675309
+INFO 2026-02-16 00:34:10.835 [main] engine.gameManager.ConfigManager.init(124) : MB_MAGICBOT_ADMINLOG:8675309
+INFO 2026-02-16 00:34:10.835 [main] engine.gameManager.ConfigManager.init(132) : Determine current Repo branch
+INFO 2026-02-16 00:34:10.835 [main] engine.gameManager.ConfigManager.init(161) : Compiling regex
+INFO 2026-02-16 00:34:10.842 [main] engine.server.login.LoginServer.init(235) : Initializing Database layer
+INFO 2026-02-16 00:34:10.842 [main] engine.server.login.LoginServer.initDatabaseLayer(296) : Configuring Magicbane to use Database: 'magicbane' on localhost:3306
+INFO 2026-02-16 00:34:11.927 [main] engine.gameManager.DbManager.configureConnectionPool(326) : Database configured with 16 connections
+INFO 2026-02-16 00:34:11.930 [main] engine.server.login.LoginServer.init(238) : Initializing Network
+INFO 2026-02-16 00:34:11.973 [main] engine.server.login.LoginServer.init(241) : Initializing Client Connection Manager
+INFO 2026-02-16 00:34:11.973 [main] engine.server.login.LoginServer.initClientConnectionManager(343) : AUTOCONFIG EXTERNAL IP ADDRESS
+INFO 2026-02-16 00:34:12.023 [main] engine.server.login.LoginServer.initClientConnectionManager(360) : External address: 45.63.65.82:6000
+INFO 2026-02-16 00:34:12.024 [main] engine.server.login.LoginServer.initClientConnectionManager(361) : Internal address: 172.17.0.2:6000
+INFO 2026-02-16 00:34:12.031 [main] engine.net.AbstractConnectionManager.<init>(54) : Shadeybane.ClientConnMan Configured to listen: /172.17.0.2:6000
+INFO 2026-02-16 00:34:12.031 [main] engine.server.login.LoginServer.init(245) : Initializing SessionManager.
+INFO 2026-02-16 00:34:12.032 [main] engine.server.login.LoginServer.init(251) : Initializing PowersManager.
+INFO 2026-02-16 00:34:12.299 [Shadeybane.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_0 with 4 workers
+INFO 2026-02-16 00:34:12.299 [Shadeybane.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_1 with 2 workers
+INFO 2026-02-16 00:34:12.299 [Shadeybane.ClientConnMan] engine.job.JobManager.<init>(51) : Adding JobPool_2 with 1 workers
+INFO 2026-02-16 00:34:12.310 [Shadeybane.ClientConnMan] engine.job.JobManager._startup(159) : JM Starting up... 
+INFO 2026-02-16 00:34:13.399 [main] engine.db.handlers.dbRuneBaseHandler.LOAD_ALLOWED_STARTING_RUNES_FOR_BASECLASS(138) : read: 97 cached: 5
+INFO 2026-02-16 00:34:13.400 [main] engine.db.handlers.dbRuneBaseHandler.LOAD_ALLOWED_STARTING_RUNES_FOR_RACE(176) : read: 324 cached: 23
+INFO 2026-02-16 00:34:13.716 [main] engine.db.handlers.dbRaceHandler.LOAD_ALL_RACES(160) : read: 26 cached: 26
+INFO 2026-02-16 00:34:13.720 [main] engine.server.login.LoginServer.init(260) : Initializing Blueprint data.
+INFO 2026-02-16 00:34:13.729 [main] engine.db.handlers.dbBlueprintHandler.LOAD_ALL_BLUEPRINTS(82) : read: 168 cached: 168
+INFO 2026-02-16 00:34:13.729 [main] engine.server.login.LoginServer.init(263) : Loading Kits
+INFO 2026-02-16 00:34:13.748 [main] engine.server.login.LoginServer.init(266) : Initializing ItemBase data.
+INFO 2026-02-16 00:34:21.886 [main] engine.db.handlers.dbItemBaseHandler.LOAD_ALL_ITEMBASES(96) : read: 5094 cached: 5094
+INFO 2026-02-16 00:34:21.886 [main] engine.server.login.LoginServer.init(269) : Initializing Race data
+INFO 2026-02-16 00:34:21.924 [main] engine.db.handlers.dbRaceHandler.LOAD_ALL_RACES(160) : read: 26 cached: 26
+INFO 2026-02-16 00:34:21.924 [main] engine.server.login.LoginServer.init(273) : Initializing Errant Guild
+INFO 2026-02-16 00:34:21.931 [main] engine.server.login.LoginServer.init(276) : Loading All Guilds
+INFO 2026-02-16 00:34:22.022 [main] engine.server.login.LoginServer.init(280) : ***Boot Successful***
+INFO 2026-02-16 00:34:22.260 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 00:36:17.289 [JobWorker_0_1] engine.server.login.LoginServerMsgHandler.Login(287) : Shadeyoaks(42218) has successfully logged in from /200.50.136.133:59137
+INFO 2026-02-16 01:04:22.265 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 01:34:22.368 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 02:04:22.379 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 02:34:22.481 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 02:53:26.698 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 02:53:26.699 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+INFO 2026-02-16 02:53:36.763 [JobWorker_0_2] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 02:53:36.763 [JobWorker_0_2] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 02:53:56.700 [JobWorker_0_1] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+WARNING 2026-02-16 02:54:06.764 [JobWorker_0_0] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+INFO 2026-02-16 03:04:22.559 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 03:34:22.624 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 03:48:37.339 [JobWorker_0_1] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 03:48:37.340 [JobWorker_0_1] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+WARNING 2026-02-16 03:49:07.341 [JobWorker_0_0] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+ERROR 2026-02-16 04:04:18.715 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1262207479 lastopcode: NONE Error Code : 1263457211
+ERROR 2026-02-16 04:04:18.715 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1913311123 lastopcode: NONE Error Code : -1601393469
+ERROR 2026-02-16 04:04:18.715 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1404260128 lastopcode: NONE Error Code : -1601393469
+ERROR 2026-02-16 04:04:18.715 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 904650288 lastopcode: NONE Error Code : -1601393469
+ERROR 2026-02-16 04:04:18.716 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 321209360 lastopcode: NONE Error Code : -1601393469
+ERROR 2026-02-16 04:04:18.716 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 255412345 lastopcode: NONE Error Code : 896622468
+ERROR 2026-02-16 04:04:18.716 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 470255560 lastopcode: NONE Error Code : 896622468
+ERROR 2026-02-16 04:04:18.716 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1027322688 lastopcode: NONE Error Code : 896622468
+ERROR 2026-02-16 04:04:18.716 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1533956622 lastopcode: NONE Error Code : 896622468
+ERROR 2026-02-16 04:04:18.716 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -461257199 lastopcode: NONE Error Code : 896622468
+ERROR 2026-02-16 04:04:18.718 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1201271334 lastopcode: NONE Error Code : 896622468
+ERROR 2026-02-16 04:04:18.721 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1696396623 lastopcode: NONE Error Code : 1420527390
+ERROR 2026-02-16 04:04:18.721 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1057784509 lastopcode: NONE Error Code : 1420527390
+ERROR 2026-02-16 04:04:18.721 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1106114054 lastopcode: NONE Error Code : 1420527390
+ERROR 2026-02-16 04:04:18.721 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -405020771 lastopcode: NONE Error Code : 1420527390
+ERROR 2026-02-16 04:04:18.721 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1535309790 lastopcode: NONE Error Code : 1420527390
+ERROR 2026-02-16 04:04:18.721 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2064540142 lastopcode: NONE Error Code : 1420527390
+ERROR 2026-02-16 04:04:18.722 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -668574811 lastopcode: NONE Error Code : -376423969
+ERROR 2026-02-16 04:04:18.722 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1492372988 lastopcode: NONE Error Code : -376423969
+ERROR 2026-02-16 04:04:18.722 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1940706779 lastopcode: NONE Error Code : -376423969
+ERROR 2026-02-16 04:04:18.727 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1078124004 lastopcode: NONE Error Code : -376423969
+ERROR 2026-02-16 04:04:18.727 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1719679808 lastopcode: NONE Error Code : -771246172
+ERROR 2026-02-16 04:04:18.727 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1383876647 lastopcode: NONE Error Code : -771246172
+ERROR 2026-02-16 04:04:18.727 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1587547325 lastopcode: NONE Error Code : -771246172
+ERROR 2026-02-16 04:04:18.728 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2047306448 lastopcode: NONE Error Code : -771246172
+ERROR 2026-02-16 04:04:18.728 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1518465952 lastopcode: NONE Error Code : 1726769765
+ERROR 2026-02-16 04:04:18.728 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 990240685 lastopcode: NONE Error Code : 1726769765
+ERROR 2026-02-16 04:04:18.728 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1669294335 lastopcode: NONE Error Code : 1726769765
+ERROR 2026-02-16 04:04:18.728 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 315499998 lastopcode: NONE Error Code : 1726769765
+ERROR 2026-02-16 04:04:18.728 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 772766205 lastopcode: NONE Error Code : 1726769765
+ERROR 2026-02-16 04:04:18.728 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -395712554 lastopcode: NONE Error Code : 1726769765
+ERROR 2026-02-16 04:04:18.728 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1404707680 lastopcode: NONE Error Code : 1726769765
+ERROR 2026-02-16 04:04:18.728 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1456188588 lastopcode: NONE Error Code : 1726769765
+ERROR 2026-02-16 04:04:18.728 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -199154897 lastopcode: NONE Error Code : 1726769765
+ERROR 2026-02-16 04:04:18.729 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1790798131 lastopcode: NONE Error Code : -70181594
+INFO 2026-02-16 04:04:22.663 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+WARNING 2026-02-16 04:04:48.748 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: a535d64be1f5ab7d84a294f85938fc68
+INFO 2026-02-16 04:16:38.332 [JobWorker_0_0] engine.net.client.ClientAuthenticator.initialize(149) : EOF on Socket Channel, Disconnecting /172.17.0.2:6000:6000
+ERROR 2026-02-16 04:16:38.333 [JobWorker_0_0] engine.net.client.ClientConnection.disconnect(231) : Tried to remove improperly initialized session. Skipping.java.lang.NullPointerException
+ERROR 2026-02-16 04:16:41.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -981617252 lastopcode: NONE Error Code : 986991118
+ERROR 2026-02-16 04:16:41.794 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 320899225 lastopcode: NONE Error Code : -809960241
+ERROR 2026-02-16 04:16:41.794 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -428770622 lastopcode: NONE Error Code : -809960241
+ERROR 2026-02-16 04:16:41.794 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1323576880 lastopcode: NONE Error Code : -809960241
+ERROR 2026-02-16 04:16:41.794 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -308623069 lastopcode: NONE Error Code : -809960241
+ERROR 2026-02-16 04:16:41.794 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -630872916 lastopcode: NONE Error Code : -809960241
+ERROR 2026-02-16 04:16:41.795 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1622676901 lastopcode: NONE Error Code : 1688055696
+ERROR 2026-02-16 04:16:41.795 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -696363922 lastopcode: NONE Error Code : 1688055696
+ERROR 2026-02-16 04:16:41.795 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -202021741 lastopcode: NONE Error Code : 1688055696
+ERROR 2026-02-16 04:16:41.795 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1038644686 lastopcode: NONE Error Code : 1688055696
+ERROR 2026-02-16 04:16:41.795 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1340241116 lastopcode: NONE Error Code : 1688055696
+ERROR 2026-02-16 04:16:41.795 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 177944124 lastopcode: NONE Error Code : 1688055696
+ERROR 2026-02-16 04:16:41.795 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 280770764 lastopcode: NONE Error Code : 1688055696
+ERROR 2026-02-16 04:16:41.796 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 750174613 lastopcode: NONE Error Code : -108895663
+ERROR 2026-02-16 04:16:41.797 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1425278155 lastopcode: NONE Error Code : -1905847022
+ERROR 2026-02-16 04:16:41.797 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2129212488 lastopcode: NONE Error Code : -1905847022
+ERROR 2026-02-16 04:16:41.797 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 660097571 lastopcode: NONE Error Code : -1905847022
+ERROR 2026-02-16 04:16:41.797 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 187157894 lastopcode: NONE Error Code : -1905847022
+ERROR 2026-02-16 04:16:41.797 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2067720808 lastopcode: NONE Error Code : -1905847022
+ERROR 2026-02-16 04:16:41.797 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1646478463 lastopcode: NONE Error Code : -1905847022
+ERROR 2026-02-16 04:16:41.797 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 519467549 lastopcode: NONE Error Code : -1905847022
+ERROR 2026-02-16 04:16:41.797 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1906392924 lastopcode: NONE Error Code : -1905847022
+ERROR 2026-02-16 04:16:41.798 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 435004285 lastopcode: NONE Error Code : 592168915
+ERROR 2026-02-16 04:16:41.798 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -118540792 lastopcode: NONE Error Code : 592168915
+ERROR 2026-02-16 04:16:41.798 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 183728452 lastopcode: NONE Error Code : 592168915
+ERROR 2026-02-16 04:16:41.798 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1745117765 lastopcode: NONE Error Code : 592168915
+ERROR 2026-02-16 04:16:41.798 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1500315076 lastopcode: NONE Error Code : 592168915
+ERROR 2026-02-16 04:16:41.798 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 405675062 lastopcode: NONE Error Code : 592168915
+ERROR 2026-02-16 04:16:41.798 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 476511224 lastopcode: NONE Error Code : 592168915
+ERROR 2026-02-16 04:16:41.798 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -349834398 lastopcode: NONE Error Code : 592168915
+ERROR 2026-02-16 04:16:41.798 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1410659159 lastopcode: NONE Error Code : 592168915
+ERROR 2026-02-16 04:16:41.798 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 705300222 lastopcode: NONE Error Code : 592168915
+ERROR 2026-02-16 04:16:41.798 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1474430963 lastopcode: NONE Error Code : 592168915
+ERROR 2026-02-16 04:16:41.799 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 456775298 lastopcode: NONE Error Code : -1204782444
+ERROR 2026-02-16 04:16:41.799 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1161625989 lastopcode: NONE Error Code : -1204782444
+ERROR 2026-02-16 04:16:41.799 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1604557971 lastopcode: NONE Error Code : -1204782444
+ERROR 2026-02-16 04:16:41.799 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1617786862 lastopcode: NONE Error Code : -1204782444
+ERROR 2026-02-16 04:16:41.799 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 442996834 lastopcode: NONE Error Code : -1204782444
+ERROR 2026-02-16 04:16:41.799 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -95530990 lastopcode: NONE Error Code : -1204782444
+ERROR 2026-02-16 04:16:41.799 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1775108298 lastopcode: NONE Error Code : -1204782444
+ERROR 2026-02-16 04:16:41.799 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1595180749 lastopcode: NONE Error Code : -1204782444
+ERROR 2026-02-16 04:16:41.799 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2068499592 lastopcode: NONE Error Code : -1204782444
+ERROR 2026-02-16 04:16:41.799 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -345019114 lastopcode: NONE Error Code : -1204782444
+ERROR 2026-02-16 04:16:41.799 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1106161799 lastopcode: NONE Error Code : -1204782444
+ERROR 2026-02-16 04:16:41.800 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1750495007 lastopcode: NONE Error Code : 627730421
+ERROR 2026-02-16 04:16:41.800 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1027594291 lastopcode: NONE Error Code : 627730421
+ERROR 2026-02-16 04:16:41.800 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -938267199 lastopcode: NONE Error Code : 627730421
+ERROR 2026-02-16 04:16:41.800 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 88115020 lastopcode: NONE Error Code : 627730421
+ERROR 2026-02-16 04:16:41.800 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 357851413 lastopcode: NONE Error Code : 627730421
+ERROR 2026-02-16 04:16:41.802 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -883714747 lastopcode: NONE Error Code : -1169220938
+ERROR 2026-02-16 04:16:41.802 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -841926785 lastopcode: NONE Error Code : 1328794999
+ERROR 2026-02-16 04:16:41.802 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2006963198 lastopcode: NONE Error Code : 1328794999
+ERROR 2026-02-16 04:16:41.802 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -130283153 lastopcode: NONE Error Code : 1328794999
+ERROR 2026-02-16 04:16:41.802 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -451950328 lastopcode: NONE Error Code : 1328794999
+ERROR 2026-02-16 04:16:41.803 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1301533482 lastopcode: NONE Error Code : 1328794999
+ERROR 2026-02-16 04:16:41.803 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1533505850 lastopcode: NONE Error Code : -468156360
+ERROR 2026-02-16 04:16:41.803 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1963007999 lastopcode: NONE Error Code : -468156360
+ERROR 2026-02-16 04:16:41.803 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1307657305 lastopcode: NONE Error Code : -468156360
+ERROR 2026-02-16 04:16:41.803 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 19806859 lastopcode: NONE Error Code : -468156360
+ERROR 2026-02-16 04:16:41.803 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 143515154 lastopcode: NONE Error Code : -468156360
+ERROR 2026-02-16 04:16:41.803 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -564282901 lastopcode: NONE Error Code : -468156360
+ERROR 2026-02-16 04:16:41.803 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1808648927 lastopcode: NONE Error Code : -468156360
+ERROR 2026-02-16 04:16:41.803 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 476405859 lastopcode: NONE Error Code : -468156360
+ERROR 2026-02-16 04:16:41.804 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 873447167 lastopcode: NONE Error Code : 2029859577
+ERROR 2026-02-16 04:16:41.804 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -74116722 lastopcode: NONE Error Code : 2029859577
+ERROR 2026-02-16 04:16:41.804 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1907822941 lastopcode: NONE Error Code : 2029859577
+ERROR 2026-02-16 04:16:41.804 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -592109722 lastopcode: NONE Error Code : 2029859577
+ERROR 2026-02-16 04:16:41.811 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 548624398 lastopcode: NONE Error Code : 2029859577
+ERROR 2026-02-16 04:16:41.813 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -132248997 lastopcode: NONE Error Code : -339073641
+ERROR 2026-02-16 04:16:41.813 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1666184542 lastopcode: NONE Error Code : -339073641
+ERROR 2026-02-16 04:16:41.813 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -314395144 lastopcode: NONE Error Code : -339073641
+ERROR 2026-02-16 04:16:41.814 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -904587107 lastopcode: NONE Error Code : -339073641
+ERROR 2026-02-16 04:16:41.814 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1925200163 lastopcode: NONE Error Code : -2136025000
+ERROR 2026-02-16 04:16:41.814 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1425727630 lastopcode: NONE Error Code : -2136025000
+ERROR 2026-02-16 04:16:41.814 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 517479543 lastopcode: NONE Error Code : -2136025000
+ERROR 2026-02-16 04:16:41.814 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1834606804 lastopcode: NONE Error Code : -2136025000
+ERROR 2026-02-16 04:16:41.814 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2136243632 lastopcode: NONE Error Code : -2136025000
+ERROR 2026-02-16 04:16:41.814 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -502654969 lastopcode: NONE Error Code : -2136025000
+ERROR 2026-02-16 04:16:41.814 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1309202625 lastopcode: NONE Error Code : -2136025000
+ERROR 2026-02-16 04:16:41.814 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1126027180 lastopcode: NONE Error Code : -2136025000
+ERROR 2026-02-16 04:16:41.814 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1555743396 lastopcode: NONE Error Code : -2136025000
+ERROR 2026-02-16 04:16:41.815 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1633798653 lastopcode: NONE Error Code : -2136025000
+ERROR 2026-02-16 04:16:41.815 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -700917091 lastopcode: NONE Error Code : 361990937
+ERROR 2026-02-16 04:16:41.815 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 835159053 lastopcode: NONE Error Code : 361990937
+ERROR 2026-02-16 04:16:41.815 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -392311569 lastopcode: NONE Error Code : 361990937
+ERROR 2026-02-16 04:16:41.815 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 118942718 lastopcode: NONE Error Code : 361990937
+ERROR 2026-02-16 04:16:41.815 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -210485398 lastopcode: NONE Error Code : 361990937
+ERROR 2026-02-16 04:16:41.816 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1584351451 lastopcode: NONE Error Code : 361990937
+ERROR 2026-02-16 04:16:41.818 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 4960966 lastopcode: NONE Error Code : -733895844
+ERROR 2026-02-16 04:16:41.818 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1320096751 lastopcode: NONE Error Code : -733895844
+ERROR 2026-02-16 04:16:41.818 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1053845480 lastopcode: NONE Error Code : -733895844
+ERROR 2026-02-16 04:16:41.818 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2002728829 lastopcode: NONE Error Code : -733895844
+ERROR 2026-02-16 04:16:41.818 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -143000707 lastopcode: NONE Error Code : -733895844
+ERROR 2026-02-16 04:16:41.818 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1217949315 lastopcode: NONE Error Code : -733895844
+ERROR 2026-02-16 04:16:41.818 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2022917965 lastopcode: NONE Error Code : -733895844
+ERROR 2026-02-16 04:16:41.819 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1770273156 lastopcode: NONE Error Code : 1764120093
+ERROR 2026-02-16 04:16:41.819 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 713965858 lastopcode: NONE Error Code : 1764120093
+ERROR 2026-02-16 04:16:41.819 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1714030355 lastopcode: NONE Error Code : 1764120093
+ERROR 2026-02-16 04:16:41.819 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -357498051 lastopcode: NONE Error Code : 1764120093
+ERROR 2026-02-16 04:16:41.819 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1263086943 lastopcode: NONE Error Code : 1764120093
+ERROR 2026-02-16 04:16:41.819 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 581416358 lastopcode: NONE Error Code : 1764120093
+ERROR 2026-02-16 04:16:41.819 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 675297637 lastopcode: NONE Error Code : 1764120093
+ERROR 2026-02-16 04:16:41.819 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -325959905 lastopcode: NONE Error Code : 1764120093
+ERROR 2026-02-16 04:16:41.819 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2133617684 lastopcode: NONE Error Code : 1764120093
+ERROR 2026-02-16 04:16:41.828 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -773402359 lastopcode: NONE Error Code : 1192138234
+ERROR 2026-02-16 04:16:41.828 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -620044817 lastopcode: NONE Error Code : -604813125
+ERROR 2026-02-16 04:16:41.828 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2053403995 lastopcode: NONE Error Code : -604813125
+ERROR 2026-02-16 04:16:41.828 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 204728152 lastopcode: NONE Error Code : -604813125
+ERROR 2026-02-16 04:16:41.828 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 72556891 lastopcode: NONE Error Code : -604813125
+ERROR 2026-02-16 04:16:41.828 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1251363919 lastopcode: NONE Error Code : -604813125
+ERROR 2026-02-16 04:16:41.828 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 959150869 lastopcode: NONE Error Code : -604813125
+ERROR 2026-02-16 04:16:41.828 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1776779568 lastopcode: NONE Error Code : -604813125
+ERROR 2026-02-16 04:16:41.828 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 226621677 lastopcode: NONE Error Code : -604813125
+ERROR 2026-02-16 04:16:41.828 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1026310522 lastopcode: NONE Error Code : -604813125
+ERROR 2026-02-16 04:16:41.829 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -880272663 lastopcode: NONE Error Code : 1893202812
+ERROR 2026-02-16 04:16:41.829 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 975297233 lastopcode: NONE Error Code : 1893202812
+ERROR 2026-02-16 04:16:41.829 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 946299311 lastopcode: NONE Error Code : 1893202812
+ERROR 2026-02-16 04:16:41.830 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1514592525 lastopcode: NONE Error Code : 1014978578
+ERROR 2026-02-16 04:16:41.830 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1784378785 lastopcode: NONE Error Code : 1014978578
+ERROR 2026-02-16 04:16:41.830 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -74701515 lastopcode: NONE Error Code : 1014978578
+ERROR 2026-02-16 04:16:41.831 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -740904708 lastopcode: NONE Error Code : 1014978578
+ERROR 2026-02-16 04:16:41.831 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 206430015 lastopcode: NONE Error Code : -781972781
+ERROR 2026-02-16 04:16:41.831 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1478120089 lastopcode: NONE Error Code : -781972781
+ERROR 2026-02-16 04:16:41.831 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -712889083 lastopcode: NONE Error Code : -781972781
+ERROR 2026-02-16 04:16:41.832 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -827535895 lastopcode: NONE Error Code : -781972781
+ERROR 2026-02-16 04:16:41.832 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2020844452 lastopcode: NONE Error Code : 1716043156
+ERROR 2026-02-16 04:16:41.832 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1843617526 lastopcode: NONE Error Code : 1716043156
+ERROR 2026-02-16 04:16:41.832 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1018563801 lastopcode: NONE Error Code : 1716043156
+ERROR 2026-02-16 04:16:41.832 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -723448976 lastopcode: NONE Error Code : 1716043156
+ERROR 2026-02-16 04:16:41.832 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2070936496 lastopcode: NONE Error Code : 1716043156
+ERROR 2026-02-16 04:16:41.832 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1817397792 lastopcode: NONE Error Code : 1716043156
+ERROR 2026-02-16 04:16:41.832 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2088268566 lastopcode: NONE Error Code : 1716043156
+ERROR 2026-02-16 04:16:41.832 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1850435313 lastopcode: NONE Error Code : 1716043156
+ERROR 2026-02-16 04:16:41.832 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 577494331 lastopcode: NONE Error Code : 1716043156
+ERROR 2026-02-16 04:16:41.833 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -146058392 lastopcode: NONE Error Code : -80908203
+ERROR 2026-02-16 04:16:41.833 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 491724707 lastopcode: NONE Error Code : -80908203
+ERROR 2026-02-16 04:16:41.833 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 719557027 lastopcode: NONE Error Code : -80908203
+ERROR 2026-02-16 04:16:41.833 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2073230065 lastopcode: NONE Error Code : -80908203
+ERROR 2026-02-16 04:16:41.833 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1305545171 lastopcode: NONE Error Code : -80908203
+ERROR 2026-02-16 04:16:41.833 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 919946478 lastopcode: NONE Error Code : -80908203
+ERROR 2026-02-16 04:16:41.833 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1632671069 lastopcode: NONE Error Code : -80908203
+ERROR 2026-02-16 04:16:41.833 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1739875056 lastopcode: NONE Error Code : -80908203
+ERROR 2026-02-16 04:16:41.833 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 143570521 lastopcode: NONE Error Code : -80908203
+ERROR 2026-02-16 04:16:41.833 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1671827149 lastopcode: NONE Error Code : -80908203
+ERROR 2026-02-16 04:16:41.834 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1008916206 lastopcode: NONE Error Code : -1877859562
+ERROR 2026-02-16 04:16:41.834 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1447775537 lastopcode: NONE Error Code : -1877859562
+ERROR 2026-02-16 04:16:41.834 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -747241003 lastopcode: NONE Error Code : -1877859562
+ERROR 2026-02-16 04:16:41.834 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1434026549 lastopcode: NONE Error Code : -1877859562
+ERROR 2026-02-16 04:16:41.834 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -750353055 lastopcode: NONE Error Code : -1877859562
+ERROR 2026-02-16 04:16:41.834 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 644675062 lastopcode: NONE Error Code : -1877859562
+ERROR 2026-02-16 04:16:41.834 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1302238472 lastopcode: NONE Error Code : -1877859562
+ERROR 2026-02-16 04:16:41.834 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1990242608 lastopcode: NONE Error Code : -1877859562
+ERROR 2026-02-16 04:16:41.834 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1483058220 lastopcode: NONE Error Code : -1877859562
+ERROR 2026-02-16 04:16:41.834 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 712968610 lastopcode: NONE Error Code : -1877859562
+ERROR 2026-02-16 04:16:41.834 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 701687860 lastopcode: NONE Error Code : -1877859562
+ERROR 2026-02-16 04:16:41.835 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1825265099 lastopcode: NONE Error Code : 620156375
+ERROR 2026-02-16 04:16:41.835 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 451467469 lastopcode: NONE Error Code : 620156375
+ERROR 2026-02-16 04:16:41.835 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2083580975 lastopcode: NONE Error Code : 620156375
+ERROR 2026-02-16 04:16:41.835 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 138192127 lastopcode: NONE Error Code : 620156375
+ERROR 2026-02-16 04:16:41.835 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1685049029 lastopcode: NONE Error Code : 620156375
+ERROR 2026-02-16 04:16:41.835 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1758740174 lastopcode: NONE Error Code : 620156375
+ERROR 2026-02-16 04:16:41.835 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -611293909 lastopcode: NONE Error Code : 620156375
+ERROR 2026-02-16 04:16:41.835 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 467335991 lastopcode: NONE Error Code : 620156375
+ERROR 2026-02-16 04:16:41.835 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1961946116 lastopcode: NONE Error Code : 620156375
+ERROR 2026-02-16 04:16:41.835 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 842175950 lastopcode: NONE Error Code : 620156375
+ERROR 2026-02-16 04:16:41.836 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1179562351 lastopcode: NONE Error Code : 620156375
+ERROR 2026-02-16 04:16:41.836 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -578084824 lastopcode: NONE Error Code : -1176794984
+ERROR 2026-02-16 04:16:41.836 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2032037153 lastopcode: NONE Error Code : -1176794984
+ERROR 2026-02-16 04:16:41.836 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1606613826 lastopcode: NONE Error Code : -1176794984
+ERROR 2026-02-16 04:16:41.836 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -802370000 lastopcode: NONE Error Code : -1176794984
+ERROR 2026-02-16 04:16:41.836 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1716388207 lastopcode: NONE Error Code : -1176794984
+ERROR 2026-02-16 04:16:41.841 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1435187713 lastopcode: NONE Error Code : -1176794984
+ERROR 2026-02-16 04:16:41.845 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1959820534 lastopcode: NONE Error Code : 749239094
+ERROR 2026-02-16 04:16:41.846 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -88529771 lastopcode: NONE Error Code : -1047712265
+ERROR 2026-02-16 04:16:41.846 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1829899410 lastopcode: NONE Error Code : -1047712265
+ERROR 2026-02-16 04:16:41.846 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -117226641 lastopcode: NONE Error Code : -1047712265
+ERROR 2026-02-16 04:16:41.846 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1312217357 lastopcode: NONE Error Code : -1047712265
+ERROR 2026-02-16 04:16:41.846 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1684603251 lastopcode: NONE Error Code : -1047712265
+ERROR 2026-02-16 04:16:41.846 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1140417675 lastopcode: NONE Error Code : -1047712265
+ERROR 2026-02-16 04:16:41.846 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2014406965 lastopcode: NONE Error Code : -1047712265
+ERROR 2026-02-16 04:16:41.846 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 539888434 lastopcode: NONE Error Code : -1047712265
+ERROR 2026-02-16 04:16:41.846 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1079504310 lastopcode: NONE Error Code : -1047712265
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -883977996 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -427614345 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 664491503 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -579672365 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -581875550 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1149814576 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -579740809 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -163568871 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1232737181 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1214136404 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 493846016 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.847 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -745047252 lastopcode: NONE Error Code : 1450303672
+ERROR 2026-02-16 04:16:41.848 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -214538681 lastopcode: NONE Error Code : -346647687
+ERROR 2026-02-16 04:16:41.848 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -900100327 lastopcode: NONE Error Code : -346647687
+ERROR 2026-02-16 04:16:41.848 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 45807263 lastopcode: NONE Error Code : -346647687
+ERROR 2026-02-16 04:16:41.848 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1121487718 lastopcode: NONE Error Code : -346647687
+ERROR 2026-02-16 04:16:41.848 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 120132027 lastopcode: NONE Error Code : -346647687
+ERROR 2026-02-16 04:16:41.848 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1763186539 lastopcode: NONE Error Code : -346647687
+ERROR 2026-02-16 04:16:41.851 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -122565839 lastopcode: NONE Error Code : 1273144016
+ERROR 2026-02-16 04:16:41.851 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 364998129 lastopcode: NONE Error Code : -523807343
+ERROR 2026-02-16 04:16:41.851 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1585477030 lastopcode: NONE Error Code : -523807343
+ERROR 2026-02-16 04:16:41.851 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 875466108 lastopcode: NONE Error Code : -523807343
+ERROR 2026-02-16 04:16:41.851 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -596554504 lastopcode: NONE Error Code : -523807343
+ERROR 2026-02-16 04:16:41.851 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1975146812 lastopcode: NONE Error Code : -523807343
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 852648997 lastopcode: NONE Error Code : -523807343
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1543386891 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -874345796 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1643105272 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1872449258 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 936683307 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 380332389 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 257465129 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1052648028 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -886705066 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1737809164 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 584314291 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.852 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1884774959 lastopcode: NONE Error Code : 1974208594
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1984135165 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1515709679 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -561847280 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 689396128 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 607945613 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 311172520 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1052186083 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1750377773 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1520521887 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1104411030 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 67620230 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1311681807 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1251877995 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.853 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -44915723 lastopcode: NONE Error Code : 177257235
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 396097023 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -212743949 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1793866563 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1497541846 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1261338889 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1738473464 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1499616478 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -26017157 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 595149149 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1013278234 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1891838251 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -709632711 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 858632646 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.854 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -356878110 lastopcode: NONE Error Code : -1619694124
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 364398547 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 587536574 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1617245803 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 189390016 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1678013480 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1121505416 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 333477132 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -994471842 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1614636753 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -997129518 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -190602598 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.855 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1065157533 lastopcode: NONE Error Code : 878321813
+ERROR 2026-02-16 04:16:41.856 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1213758841 lastopcode: NONE Error Code : -918629546
+ERROR 2026-02-16 04:16:41.856 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -444048664 lastopcode: NONE Error Code : -918629546
+ERROR 2026-02-16 04:16:41.856 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1750189249 lastopcode: NONE Error Code : -918629546
+ERROR 2026-02-16 04:16:41.856 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1301809301 lastopcode: NONE Error Code : -918629546
+ERROR 2026-02-16 04:16:41.856 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1234052994 lastopcode: NONE Error Code : -918629546
+ERROR 2026-02-16 04:16:41.856 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -724334397 lastopcode: NONE Error Code : -918629546
+ERROR 2026-02-16 04:16:41.861 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1072903477 lastopcode: NONE Error Code : -394724624
+ERROR 2026-02-16 04:16:41.861 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -115743176 lastopcode: NONE Error Code : -394724624
+ERROR 2026-02-16 04:16:41.861 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 896140956 lastopcode: NONE Error Code : -394724624
+ERROR 2026-02-16 04:16:41.861 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1182767850 lastopcode: NONE Error Code : -394724624
+ERROR 2026-02-16 04:16:41.862 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1303262138 lastopcode: NONE Error Code : 2103291313
+ERROR 2026-02-16 04:16:41.862 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 737300951 lastopcode: NONE Error Code : 2103291313
+ERROR 2026-02-16 04:16:41.862 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1298348011 lastopcode: NONE Error Code : 2103291313
+ERROR 2026-02-16 04:16:41.862 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1372657368 lastopcode: NONE Error Code : 2103291313
+ERROR 2026-02-16 04:16:41.862 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -883153106 lastopcode: NONE Error Code : 2103291313
+ERROR 2026-02-16 04:16:41.862 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1687671609 lastopcode: NONE Error Code : 2103291313
+ERROR 2026-02-16 04:16:41.862 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2055318795 lastopcode: NONE Error Code : 2103291313
+ERROR 2026-02-16 04:16:41.862 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 375669154 lastopcode: NONE Error Code : 2103291313
+ERROR 2026-02-16 04:16:41.865 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1623122467 lastopcode: NONE Error Code : -1490611405
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1021836238 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -200190291 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1816048017 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -701342661 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1923593952 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 793661039 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1119228212 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 492451081 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 175444888 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2050631289 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -603790949 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.867 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1741267023 lastopcode: NONE Error Code : 1708469110
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -851983997 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -900571417 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -81381200 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1400975886 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1566186054 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -385666488 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -246840883 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -552322535 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1805785609 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -634563779 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1983275499 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1671747353 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2014591699 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.868 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -643484699 lastopcode: NONE Error Code : -88482249
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 341260493 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 265924631 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1286130523 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1491997193 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -908331319 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -90709342 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -824104338 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1408033343 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 584207906 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1912090697 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 999343101 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1078887333 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1264063967 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.869 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2029994344 lastopcode: NONE Error Code : -1885433608
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -712777434 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 844461803 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1819855676 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2100197294 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -303519794 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1155026995 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -467318916 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1457044109 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1618453059 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 948561238 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1172971982 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1698587882 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1134298897 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.870 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1832598992 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.871 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1779865616 lastopcode: NONE Error Code : 1531309454
+ERROR 2026-02-16 04:16:41.871 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1633128113 lastopcode: NONE Error Code : -265641905
+ERROR 2026-02-16 04:16:41.871 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1920669494 lastopcode: NONE Error Code : -265641905
+ERROR 2026-02-16 04:16:41.871 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1126054450 lastopcode: NONE Error Code : -265641905
+ERROR 2026-02-16 04:16:41.882 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2084867677 lastopcode: NONE Error Code : -136559186
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 864625771 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -786336192 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1446908581 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1118339972 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1158197930 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1255569913 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -950625905 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1881958379 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1756023193 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2119002749 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1258294814 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -798178012 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.885 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -541037465 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 470435755 lastopcode: NONE Error Code : 1265569970
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -718429710 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -420849966 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1461534374 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 790714343 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1528529149 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1109243058 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 844749532 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 34248233 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1144563692 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -180074254 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1776203143 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 781053838 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -785346388 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.886 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1872109182 lastopcode: NONE Error Code : -531381389
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -797043440 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 9843547 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1164692272 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -15697781 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -872769317 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -349549930 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 6035628 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1587308061 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1959110497 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -883448744 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 118083902 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1329354249 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2034325867 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1385123855 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.887 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1698001038 lastopcode: NONE Error Code : 1966634548
+ERROR 2026-02-16 04:16:41.888 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 889124337 lastopcode: NONE Error Code : 169683189
+ERROR 2026-02-16 04:16:41.888 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1286932598 lastopcode: NONE Error Code : 169683189
+ERROR 2026-02-16 04:16:41.888 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1205528370 lastopcode: NONE Error Code : 169683189
+ERROR 2026-02-16 04:16:41.888 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 492848096 lastopcode: NONE Error Code : 169683189
+ERROR 2026-02-16 04:16:41.888 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1925254488 lastopcode: NONE Error Code : 169683189
+ERROR 2026-02-16 04:16:41.888 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -988850331 lastopcode: NONE Error Code : 169683189
+ERROR 2026-02-16 04:16:41.888 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1883959598 lastopcode: NONE Error Code : 169683189
+ERROR 2026-02-16 04:16:41.888 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1522478931 lastopcode: NONE Error Code : 169683189
+ERROR 2026-02-16 04:16:42.662 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 847265745 lastopcode: NONE Error Code : -97318160
+ERROR 2026-02-16 04:16:42.792 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1399255086 lastopcode: NONE Error Code : -3473010
+ERROR 2026-02-16 04:16:42.792 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 355564792 lastopcode: NONE Error Code : -3473010
+ERROR 2026-02-16 04:16:42.792 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -13254967 lastopcode: NONE Error Code : -3473010
+ERROR 2026-02-16 04:16:42.792 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -204636460 lastopcode: NONE Error Code : -3473010
+ERROR 2026-02-16 04:16:42.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1197900000 lastopcode: NONE Error Code : -3473010
+ERROR 2026-02-16 04:16:42.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 698951145 lastopcode: NONE Error Code : -1800424369
+ERROR 2026-02-16 04:16:42.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 912885506 lastopcode: NONE Error Code : -1800424369
+ERROR 2026-02-16 04:16:42.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 681935858 lastopcode: NONE Error Code : -1800424369
+ERROR 2026-02-16 04:16:42.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -613299711 lastopcode: NONE Error Code : -1800424369
+ERROR 2026-02-16 04:16:42.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -273274329 lastopcode: NONE Error Code : -1800424369
+ERROR 2026-02-16 04:16:42.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 393633409 lastopcode: NONE Error Code : -1800424369
+ERROR 2026-02-16 04:16:42.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1693072030 lastopcode: NONE Error Code : -1800424369
+ERROR 2026-02-16 04:16:42.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1300315950 lastopcode: NONE Error Code : -1800424369
+ERROR 2026-02-16 04:16:42.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -440896769 lastopcode: NONE Error Code : -1800424369
+ERROR 2026-02-16 04:16:42.793 [JobWorker_0_1] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1717541524 lastopcode: NONE Error Code : -1800424369
+WARNING 2026-02-16 04:17:08.333 [JobWorker_0_0] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 00000000000000000000000000000000
+WARNING 2026-02-16 04:17:12.663 [JobWorker_0_3] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 4f0222604a19346d350ad84a8adfa85c
+WARNING 2026-02-16 04:17:23.306 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 04c2a6cfd6d677eb4878261c9111e256
+ERROR 2026-02-16 04:20:00.991 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 79559526 lastopcode: NONE Error Code : 1076700376
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -444317517 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1808961408 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -423467744 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -704625387 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1241964312 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -90442665 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1273437576 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -816718776 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1163970502 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1744489364 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -589634552 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1296243484 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -169324870 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -238339025 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.992 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1657347278 lastopcode: NONE Error Code : -720250983
+ERROR 2026-02-16 04:20:00.993 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 177017888 lastopcode: NONE Error Code : 1777764954
+ERROR 2026-02-16 04:20:00.993 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 420617123 lastopcode: NONE Error Code : 1777764954
+ERROR 2026-02-16 04:20:00.993 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -979632937 lastopcode: NONE Error Code : 1777764954
+ERROR 2026-02-16 04:20:00.993 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 745148892 lastopcode: NONE Error Code : 1777764954
+ERROR 2026-02-16 04:20:00.993 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 239802149 lastopcode: NONE Error Code : 1777764954
+ERROR 2026-02-16 04:20:00.993 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1778272203 lastopcode: NONE Error Code : 1777764954
+ERROR 2026-02-16 04:20:00.993 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 601875238 lastopcode: NONE Error Code : 1777764954
+ERROR 2026-02-16 04:20:00.993 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -582987089 lastopcode: NONE Error Code : 1777764954
+ERROR 2026-02-16 04:20:00.993 [JobWorker_0_3] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -529643038 lastopcode: NONE Error Code : 1777764954
+WARNING 2026-02-16 04:20:31.093 [JobWorker_0_2] engine.gameManager.SessionManager.cSessionCleanup(65) : Failed to remove cross server session for key: 1759498a95f4f2563ab43a4f19d05be9
+INFO 2026-02-16 04:34:22.731 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 05:04:22.799 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 05:34:22.957 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 06:04:22.991 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 06:34:23.060 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 07:04:23.161 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 07:34:23.166 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
+INFO 2026-02-16 08:04:23.183 [main] engine.server.login.LoginServer.exec(215) : Keepalive: Chars:1 Guilds:13 Cities:0 Rulers:0
