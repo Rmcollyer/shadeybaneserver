@@ -1,0 +1,31 @@
+Skipping git pull to preserve local changes...
+Buildfile: /opt/magicbane/build/build.xml
+
+clean:
+   [delete] Deleting directory /opt/magicbane/build/bin
+    [mkdir] Created dir: /opt/magicbane/build/bin
+   [delete] Deleting directory /opt/magicbane/build/classes
+    [mkdir] Created dir: /opt/magicbane/build/classes
+
+compile:
+    [javac] Compiling 825 source files to /opt/magicbane/build/classes
+    [javac] /opt/magicbane/build/Server/src/engine/objects/CharacterItemManager.java:39: error: duplicate class: engine.objects.CharacterItemManager
+    [javac] public class CharacterItemManager {
+    [javac]        ^
+    [javac] /opt/magicbane/build/Server/src/engine/gameManager/CharacterItemManager.java:39: error: duplicate class: engine.objects.CharacterItemManager
+    [javac] public class CharacterItemManager {
+    [javac]        ^
+    [javac] /opt/magicbane/build/Server/src/engine/net/client/ClientMessagePump.java:168: error: cannot access CharacterItemManager
+    [javac]         CharacterItemManager itemManager = pc.getCharItemManager();
+    [javac]         ^
+    [javac]   bad source file: /opt/magicbane/build/Server/src/engine/gameManager/CharacterItemManager.java
+    [javac]     file does not contain class engine.gameManager.CharacterItemManager
+    [javac]     Please remove or make sure it appears in the correct subdirectory of the sourcepath.
+    [javac] Note: /opt/magicbane/build/Server/src/engine/net/client/Protocol.java uses unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+    [javac] 3 errors
+
+BUILD FAILED
+/opt/magicbane/build/build.xml:24: Compile failed; see the compiler error output for details.
+
+Total time: 6 seconds

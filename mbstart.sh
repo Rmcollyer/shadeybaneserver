@@ -8,40 +8,37 @@ cat /dev/null > console_login
 cat /dev/null > console_server
 
 # Load in config data for MagicBane
-# If no config located in the mount directory
-# then we will use a default bootable config
-# from mb.data
-
-if test -f "mb.conf/magicbane.conf"; then
+if [ -f "mb.conf/magicbane.conf" ]; then
     CONFIGFILE="mb.conf/magicbane.conf"
-   else
+else
     CONFIGFILE="mb.data/magicbane.conf"
 fi
 
-echo Configure using $CONFIGFILE
+echo "Configure using $CONFIGFILE"
 
 set -a
-. $CONFIGFILE
+. "$CONFIGFILE"
 set +a
 
-# The local address used by Bind can differ from
-# the public facing IP for a number of reasons.
-# In the case of MagicBox; a network bridge.
+# Build CLASSPATH from lib folder
+CP=""
+for jar in lib/*.jar; do
+    CP="$CP:$jar"
+done
+export CLASSPATH="$CP"
 
-if [ $MB_BIND_ADDR == "0.0.0.0" ]; then
-export MB_BIND_ADDR=$(hostname -I | grep -o "^[0-9.]*")
+if [ "$MB_BIND_ADDR" == "0.0.0.0" ]; then
+    export MB_BIND_ADDR=$(hostname -I | awk '{print $1}')
 fi
 
 # Touch population file if it does not yet exist
-
-if [ ! -f mb.data/$MB_WORLD_NAME.pop ]; then
+if [ ! -f "mb.data/$MB_WORLD_NAME.pop" ]; then
     echo "mb.data/$MB_WORLD_NAME.pop"
-    echo 0 > mb.data/$MB_WORLD_NAME.pop
+    echo 0 > "mb.data/$MB_WORLD_NAME.pop"
 fi
 
-echo starting servers
+echo "starting servers"
 
 ./mblogin_start.sh &>> console_login &
-./mbserver_start.sh $1 &>> console_server &
+./mbserver_start.sh "$1" &>> console_server &
 exit 0
-

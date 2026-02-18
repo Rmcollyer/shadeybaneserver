@@ -1,0 +1,8 @@
+build/bin/
+build/classes/
+logs/
+*.log
+*.pid
+console_login
+console_server
+src_temp/

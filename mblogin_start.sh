@@ -1,39 +1,19 @@
 #!/bin/bash
-
 LIB=build/bin/magicbane.jar
 
-search=$(ps --pid `cat logs/login.pid` -o comm=)
-
-if [ $search ]
-        then
-                echo "Exit - server is already running"
-		exit 1
-        else
-                echo $$ > logs/login.pid
+# Load configuration into environment
+if [ -f "magicbane.conf" ]; then
+    set -a
+    . ./magicbane.conf
+    set +a
 fi
 
-# Check that configuration is present
-
-if [ -z "$MB_WORLD_NAME" ]; then
-    
-if test -f "mb.conf/magicbane.conf"; then
-    CONFIGFILE="mb.conf/magicbane.conf"
-   else
-    CONFIGFILE="mb.data/magicbane.conf"
+if [ -f "logs/login.pid" ]; then
+    PID=$(cat logs/login.pid)
+    if ps -p $PID > /dev/null; then
+        echo "Exit - server is already running"
+        exit 1
+    fi
 fi
-
-echo Configure using $CONFIGFILE
-
-set -a
-. $CONFIGFILE
-set +a
-    
-fi
-
-if [ "$1" == "-debug" ]
-	then
-
-        exec java -server -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5000,server=y -cp "$CLASSPATH":"$LIB" engine.server.login.LoginServer
-	else
-	exec java -server -cp "$CLASSPATH":"$LIB" engine.server.login.LoginServer -Djava.awt.headless=true
-fi
+echo $$ > logs/login.pid
+exec java -server -cp "$LIB:lib/*" engine.server.login.LoginServer
