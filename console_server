@@ -30565,3 +30565,40 @@ INFO 2026-02-18 02:44:08.603 [respawnThread] engine.gameManager.LootManager.Gene
 INFO 2026-02-18 02:44:58.646 [JobWorker_0_3] engine.gameManager.LootManager.AutoLoot(88) : AUTO-LOOT SUCCESS: Transferred Master of Pole Arms to Shadeyoakz
 INFO 2026-02-18 02:44:58.654 [JobWorker_0_3] engine.gameManager.LootManager.AutoLoot(88) : AUTO-LOOT SUCCESS: Transferred Gladiator to Shadeyoakz
 INFO 2026-02-18 02:46:09.902 [warehousePush] engine.workthreads.WarehousePushThread.run(346) : WAREHOUSEPUSH DISABLED: EARLY EXIT
+INFO 2026-02-18 02:49:35.509 [JobWorker_0_3] engine.gameManager.LootManager.AutoLoot(88) : AUTO-LOOT SUCCESS: Transferred Long Bow to Shadeyoakz
+ERROR 2026-02-18 02:50:37.878 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 369304219 lastopcode: NONE Error Code : -1964361867
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1292518497 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 354153907 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1103370238 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1158136222 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2115683306 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1780679569 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1176092007 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2099644997 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -254468510 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1984595781 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 941228901 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1649117979 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -573181577 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 20325954 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 182208140 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -405628756 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 240397188 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 140537414 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -931739171 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1505760171 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1454454389 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 517395023 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -2140333218 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 2054965301 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 950184732 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1304292532 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : 1790988016 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -1863450762 lastopcode: NONE Error Code : -1763957810
+ERROR 2026-02-18 02:50:37.879 [JobWorker_0_2] engine.net.NetMsgFactory.getNewInstanceOf(100) : Invalid protocol msg  : -629537099 lastopcode: NONE Error Code : -1763957810
+INFO 2026-02-18 02:51:28.383 [respawnThread] engine.gameManager.LootManager.GenerateMobLoot(105) : AUTO-LOOT PROBE: No Killer killed Giant Marsh Alligator
+INFO 2026-02-18 02:51:28.383 [respawnThread] engine.gameManager.LootManager.GenerateGoldDrop(355) : AUTO-LOOT PROBE: Gold=32610 Killer=NULL Type=N/A
+INFO 2026-02-18 02:51:28.383 [respawnThread] engine.gameManager.LootManager.GenerateGoldDrop(376) : AUTO-LOOT PROBE: Killer is not PlayerCharacter or NULL. Type=NULL
+INFO 2026-02-18 02:51:28.383 [respawnThread] engine.gameManager.LootManager.GenerateGoldDrop(381) : AUTO-LOOT PROBE: Gold left on mob (Looted=false).
+INFO 2026-02-18 02:51:28.384 [respawnThread] engine.gameManager.LootManager.GenerateLootDrop(398) : AUTO-LOOT PROBE: Item Generated. Killer=NULL
+INFO 2026-02-18 02:51:47.796 [respawnThread] engine.gameManager.LootManager.GenerateMobLoot(105) : AUTO-LOOT PROBE: No Killer killed Giant Marsh Alligator
